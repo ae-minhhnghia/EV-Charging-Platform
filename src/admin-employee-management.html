@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Hellospark: Employee Management</title>
+      <link
+         rel="stylesheet"
+         href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css"
+         />
+      <link rel="stylesheet" href="../static/css/global.css" />
+      <link rel="shortcut icon" type="svg" href="../static/img/tab-icon.svg" />
+   </head>
+   <body>
+      <div class="page">
+         <!-- Navbar -->
+         <header class="navbar navbar-expand-md d-print-none">
+            <div class="container-xl">
+               <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#navbar-menu"
+                  aria-controls="navbar-menu"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                  >
+               <span class="navbar-toggler-icon"></span>
+               </button>
+               <a href="#" aria-label="My Brand" class="navbar-brand navbar-brand-autodark me-3">
+               <img
+                  src="../static/img/admin-homepage-img/logo.svg"
+                  alt="My Brand"
+                  class="navbar-brand-image"
+                  />
+               </a>
+               <div class="navbar-nav flex-row order-md-last ms-auto">
+                  <div class="nav-item d-none d-md-flex me-2">
+                     <a href="#" class="nav-link px-0" aria-label="Toggle theme">
+                        <svg
+                           xmlns="http://www.w3.org/2000/svg"
+                           class="icon"
+                           width="24"
+                           height="24"
+                           viewBox="0 0 24 24"
+                           fill="none"
+                           stroke="currentColor"
+                           stroke-width="2"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           aria-hidden="true"
+                           >
+                           <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                           <path
+                              d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"
+                              />
+                        </svg>
+                     </a>
+                  </div>
+                  <div class="nav-item dropdown d-none d-md-flex me-2">
+                     <a
+                        href="#"
+                        class="nav-link px-0 position-relative"
+                        data-bs-toggle="dropdown"
+                        tabindex="-1"
+                        aria-label="Show notifications"
+                        >
+                        <svg
+                           xmlns="http://www.w3.org/2000/svg"
+                           class="icon"
+                           width="24"
+                           height="24"
+                           viewBox="0 0 24 24"
+                           fill="none"
+                           stroke="currentColor"
+                           stroke-width="2"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           aria-hidden="true"
+                           >
+                           <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                           <path
+                              d="M10 5a2 2 0 0 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6"
+                              />
+                           <path d="M9 17v1a3 3 0 0 0 6 0v-1" />
+                        </svg>
+                     </a>
+                     <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                        <span class="dropdown-header">Notifications</span>
+                        <a href="#" class="dropdown-item">New order received</a>
+                        <a href="#" class="dropdown-item">Station #12 offline</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item text-center">View all</a>
+                     </div>
+                  </div>
+                  <div class="nav-item dropdown d-none d-md-flex me-2">
+                     <a
+                        href="#"
+                        class="nav-link px-0 position-relative"
+                        data-bs-toggle="dropdown"
+                        tabindex="-1"
+                        aria-label="Show notifications"
+                        >
+                        <svg
+                           xmlns="http://www.w3.org/2000/svg"
+                           width="24"
+                           height="24"
+                           viewBox="0 0 24 24"
+                           fill="none"
+                           stroke="currentColor"
+                           stroke-width="2"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           class="icon icon-tabler icons-tabler-outline icon-tabler-world"
+                           >
+                           <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                           <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                           <path d="M3.6 9h16.8" />
+                           <path d="M3.6 15h16.8" />
+                           <path d="M11.5 3a17 17 0 0 0 0 18" />
+                           <path d="M12.5 3a17 17 0 0 1 0 18" />
+                        </svg>
+                     </a>
+                     <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                        <span class="dropdown-header">LANGUAGES</span>
+                        <a href="#" class="dropdown-item">English</a>
+                        <a href="#" class="dropdown-item">Vietnamese</a>
+                     </div>
+                  </div>
+                  <div class="nav-item dropdown">
+                     <a href="#" class="nav-link d-flex lh-1 text-reset" data-bs-toggle="dropdown" aria-label="Open user menu">
+                        <span class="avatar avatar-sm bg-primary-lt rounded-circle position-relative">
+                        NM
+                        <span class="badge bg-success position-absolute bottom-0 end-0"></span>
+                        </span>
+                        <div class="d-none d-xl-block ps-2">
+                           <div>Nghia Minh</div>
+                           <div class="mt-1 small text-secondary">Manager</div>
+                        </div>
+                     </a>
+                     <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                        <a href="#" class="dropdown-item">Status</a>
+                        <a href="./profile.html" class="dropdown-item">Profile</a>
+                        <a href="#" class="dropdown-item">Feedback</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="./settings.html" class="dropdown-item">Settings</a>
+                        <a href="admin-login.html" class="dropdown-item">Logout</a>
+                     </div>
+                  </div>
+               </div>
+               <div class="collapse navbar-collapse" id="navbar-menu">
+               <ul class="navbar-nav">
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-homepage.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-layout-dashboard">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M5 16h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                              <path d="M15 12h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M15 4h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-station-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-charging-pile">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M18 7l-1 1" />
+                              <path d="M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3" />
+                              <path d="M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14" />
+                              <path d="M9 11.5l-1.5 2.5h3l-1.5 2.5" />
+                              <path d="M3 20l12 0" />
+                              <path d="M4 8l10 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Station</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-product-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-dropbox">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7.5 10.625l-4.5 -2.813l4.5 -2.812l4.5 2.813m-4.5 2.812l4.5 -2.813m-4.5 2.813l-4.5 2.823l4.5 2.802m0 -5.625l4.5 2.823m0 -5.636l4.5 2.791l4.5 -2.812l-4.5 -2.791l-4.5 2.813m-4.5 8.438l4.5 -2.802m-4.5 2.802v1.123l4.5 2.627l4.5 -2.627v-1.123m-4.5 -2.802l4.5 -2.823l4.5 2.823l-4.5 2.802m-4.5 -2.802l4.5 2.802"/>
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Product</span>
+                     </a>
+                  </li>
+                  <li class="nav-item active">
+                     <a class="nav-link" href="admin-employee-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-users">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+                              <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                              <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Employee</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cash">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3" />
+                              <path d="M7 10a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8" />
+                              <path d="M12 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Finance</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+            </div>
+         </header>
+         <div class="page-wrapper">
+            <!-- Page header -->
+            <div class="page-header d-print-none">
+               <div class="container-xl">
+                  <div class="row mb-3">
+                     <div class="col-12">
+                        <div class="input-icon">
+                           <input type="text" class="form-control" placeholder="Search…" />
+                           <span class="input-icon-addon">
+                              <svg
+                                 xmlns="http://www.w3.org/2000/svg"
+                                 class="icon"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 stroke="currentColor"
+                                 fill="none"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 >
+                                 <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                                 <path d="M21 21l-6 -6" />
+                              </svg>
+                           </span>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="row g-2 align-items-center">
+                     <div class="col">
+                        <div class="page-pretitle">Employee Management</div>
+                        <h2 class="page-title">Overview</h2>
+                     </div>
+                     <div class="col-auto ms-auto d-print-none">
+                        <a href="admin-create-account.html" class="btn btn-primary d-none d-sm-inline-block">
+                           <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              class="icon"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              stroke-width="2"
+                              stroke="currentColor"
+                              fill="none"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              >
+                              <line x1="12" y1="5" x2="12" y2="19" />
+                              <line x1="5" y1="12" x2="19" y2="12" />
+                           </svg>
+                           Create New Account
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- Page body -->
+            <div class="page-body">
+               <div class="container-xl">
+                  <div class="row row-cards g-3">
+                     <!-- Employee Status -->
+                     <div class="col-12 col-lg-6">
+                        <div class="card">
+                           <div class="card-header">
+                              <h3 class="card-title">Employee Status</h3>
+                           </div>
+                           <div class="table-responsive rounded-bottom" style="height: 550px; overflow-y: auto;">
+                              <table class="table table-vcenter table-sm card-table table-striped" style="font-size: 0.8rem;">
+                                 <thead
+                                    style="
+                                    position: sticky;
+                                    top: 0;
+                                    background: var(--tblr-card-bg);
+                                    z-index: 10;
+                                    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+                                    "
+                                    >
+                                    <tr>
+                                       <th>Name</th>
+                                       <th>Title</th>
+                                       <th>Role</th>
+                                       <th>Status</th>
+                                       <th></th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-azure-lt">MN</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Tran Minh Nghia</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00108250@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Manager</div>
+                                          <div class="text-secondary small">Management</div>
+                                       </td>
+                                       <td><span class="badge bg-blue-lt badge-sm">Admin</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot status-dot-animated bg-green me-1"></span>
+                                             <span class="text-green">Online</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-red-lt">TA</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Luu Truong An</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00103267@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Technician</div>
+                                          <div class="text-secondary small">Engineering</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot bg-secondary me-1"></span>
+                                             <span class="text-secondary">Offline</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-green-lt">TD</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Nguyen Thuy Dung</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00208277@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Barista</div>
+                                          <div class="text-secondary small">Service</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot bg-secondary me-1"></span>
+                                             <span class="text-secondary">Offline</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-pink-lt">TM</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Luong Thi Tra My</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00201546@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Receptionist</div>
+                                          <div class="text-secondary small">Front Desk</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot status-dot-animated bg-green me-1"></span>
+                                             <span class="text-green">Online</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-cyan-lt">LA</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Vu Linh Anh</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00201218@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Cleaner</div>
+                                          <div class="text-secondary small">Housekeeping</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot bg-secondary me-1"></span>
+                                             <span class="text-secondary">Offline</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-gray-lt">PV</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Pham Nhat Vuong</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00105091@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Security</div>
+                                          <div class="text-secondary small">Security</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot status-dot-animated bg-green me-1"></span>
+                                             <span class="text-green">Online</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-purple-lt">DL</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Tran Dinh Long</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00102120@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Marketing</div>
+                                          <div class="text-secondary small">Marketing</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot status-dot-animated bg-green me-1"></span>
+                                             <span class="text-green">Online</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-indigo-lt">HL</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Tran Ha Linh</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00205492@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Head Chef</div>
+                                          <div class="text-secondary small">Kitchen</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot bg-secondary me-1"></span>
+                                             <span class="text-secondary">Offline</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-green-lt">QB</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Ngo Quoc Bao</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00102606@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Barista</div>
+                                          <div class="text-secondary small">Service</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot status-dot-animated bg-green me-1"></span>
+                                             <span class="text-green">Online</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td>
+                                          <div class="d-flex py-1 align-items-center">
+                                             <span class="avatar avatar-xs me-2 rounded bg-orange-lt">TT</span>
+                                             <div class="flex-fill">
+                                                <div class="font-weight-medium text-nowrap">Dang Thuy Trang</div>
+                                                <div class="text-secondary">
+                                                   <a href="#" class="text-reset">HAN00206584@hellospark.com</a>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </td>
+                                       <td>
+                                          <div class="font-weight-medium">Receptionist</div>
+                                          <div class="text-secondary small">Front Desk</div>
+                                       </td>
+                                       <td><span class="badge bg-secondary-lt badge-sm">Staff</span></td>
+                                       <td class="text-nowrap">
+                                          <div class="d-flex align-items-center">
+                                             <span class="status-dot bg-secondary me-1"></span>
+                                             <span class="text-secondary">Offline</span>
+                                          </div>
+                                       </td>
+                                       <td class="text-end">
+                                          <div class="dropdown">
+                                             <button
+                                                class="btn btn-sm btn-outline-secondary dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown"
+                                                >
+                                             ACTION
+                                             </button>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                <a class="dropdown-item" href="#">Add Task</a>
+                                                <a class="dropdown-item" href="#">Send Message</a>
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                        </div>
+                     </div>
+                     <!-- Recent Activities -->
+                     <div class="col-12 col-lg-6">
+                        <div class="card">
+                           <div class="card-header">
+                              <h3 class="card-title">Recent Activities</h3>
+                           </div>
+                           <div class="card-body card-body-scrollable" style="height: 550px; overflow-y: auto;">
+                              <div class="divide-y">
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-red-lt">TA</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Luu Truong An reported a critical error on DC Fast Charger #02</strong>.
+                                          </div>
+                                          <div class="text-secondary">10 minutes ago</div>
+                                       </div>
+                                       <div class="col-auto align-self-center">
+                                          <div class="badge bg-primary"></div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-green-lt">TD</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Nguyen Thuy Dung completed a large catering order for VIP Table #05</strong>.
+                                          </div>
+                                          <div class="text-secondary">25 minutes ago</div>
+                                       </div>
+                                       <div class="col-auto align-self-center">
+                                          <div class="badge bg-primary"></div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-azure-lt">MN</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Tran Minh Nghia</strong> approved the purchase request for
+                                             <strong>New Siemens spare parts</strong>.
+                                          </div>
+                                          <div class="text-secondary">42 minutes ago</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-pink-lt">TM</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Luong Thi Tra My</strong> registered a new membership account for
+                                             <strong>Guest: Alex Johnson</strong>.
+                                          </div>
+                                          <div class="text-secondary">1 hour ago</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-indigo-lt">HL</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Tran Ha Linh</strong> updated the inventory status for
+                                             <strong>Fresh Kitchen Supplies</strong>.
+                                          </div>
+                                          <div class="text-secondary">2 hours ago</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-gray-lt">PV</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Pham Nhat Vuong</strong> logged a security patrol check at
+                                             <strong>Zone B - Parking Lot</strong>.
+                                          </div>
+                                          <div class="text-secondary">3 hours ago</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-purple-lt">DL</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Tran Dinh Long</strong> scheduled a social media post:
+                                             <strong>"Happy Hour Charging Promo"</strong>.
+                                          </div>
+                                          <div class="text-secondary">Yesterday</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-cyan-lt">LA</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Vu Linh Anh</strong> marked the <strong>Restroom Maintenance Checklist</strong> as complete.
+                                          </div>
+                                          <div class="text-secondary">Yesterday</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-green-lt">QB</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Ngo Quoc Bao</strong> performed the daily calibration of the
+                                             <strong>Espresso Machine</strong>.
+                                          </div>
+                                          <div class="text-secondary">2 days ago</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div>
+                                    <div class="row">
+                                       <div class="col-auto">
+                                          <span class="avatar me-2 rounded bg-orange-lt">TT</span>
+                                       </div>
+                                       <div class="col">
+                                          <div class="text-truncate">
+                                             <strong>Dang Thuy Trang</strong> resolved a booking conflict for <strong>Charging Slot #08</strong>.
+                                          </div>
+                                          <div class="text-secondary">2 days ago</div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <!-- Section: All Users -->
+                     <div class="col-12">
+                        <div class="d-flex align-items-center w-100">
+                           <h2 class="page-title mb-0">All Employees</h2>
+                        </div>
+                     </div>
+                     <div class="col-12">
+                        <div class="row row-cards">
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-azure-lt">MN</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Tran Minh Nghia</a></h3>
+                                    <div class="text-secondary">Manager</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-primary-lt">Admin</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00108250@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-red-lt">TA</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Luu Truong An</a></h3>
+                                    <div class="text-secondary">Technician</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00103267@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-green-lt">TD</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Nguyen Thuy Dung</a></h3>
+                                    <div class="text-secondary">Barista</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00208277@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-pink-lt">TM</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Luong Thi Tra My</a></h3>
+                                    <div class="text-secondary">Receptionist</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00201546@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-cyan-lt">LA</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Vu Linh Anh</a></h3>
+                                    <div class="text-secondary">Cleaner</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00201218@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-gray-lt">PV</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Pham Nhat Vuong</a></h3>
+                                    <div class="text-secondary">Security</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00105091@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-purple-lt">DL</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Tran Dinh Long</a></h3>
+                                    <div class="text-secondary">Marketing</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00102120@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-indigo-lt">HL</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Tran Ha Linh</a></h3>
+                                    <div class="text-secondary">Head Chef</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00205492@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-green-lt">QB</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Ngo Quoc Bao</a></h3>
+                                    <div class="text-secondary">Barista</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00102606@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-orange-lt">TT</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Dang Thuy Trang</a></h3>
+                                    <div class="text-secondary">Receptionist</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00206584@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-blue-lt">LH</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Le Van Hung</a></h3>
+                                    <div class="text-secondary">Technician</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00109981@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-yellow-lt">NM</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Nguyen Thi Mai</a></h3>
+                                    <div class="text-secondary">Accountant</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00203342@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-teal-lt">DT</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Doan Minh Tuan</a></h3>
+                                    <div class="text-secondary">Security</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00107721@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-pink-lt">HH</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Hoang Thu Ha</a></h3>
+                                    <div class="text-secondary">Marketing</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00209182@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-lime-lt">BN</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Bui Van Nam</a></h3>
+                                    <div class="text-secondary">Barista</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00101102@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-purple-lt">PL</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Pham Thi Lan</a></h3>
+                                    <div class="text-secondary">Receptionist</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00204481@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-red-lt">TQ</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Trinh Van Quyet</a></h3>
+                                    <div class="text-secondary">Manager</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-primary-lt">Admin</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00109911@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-azure-lt">CS</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Cao Thai Son</a></h3>
+                                    <div class="text-secondary">Cleaner</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00201299@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-orange-lt">VH</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Vuong Dinh Hue</a></h3>
+                                    <div class="text-secondary">Technician</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00108823@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-md-6 col-lg-3">
+                              <div class="card">
+                                 <div class="card-body p-4 text-center">
+                                    <span class="avatar avatar-xl mb-3 rounded bg-cyan-lt">XP</span>
+                                    <h3 class="m-0 mb-1"><a href="#">Nguyen Xuan Phuc</a></h3>
+                                    <div class="text-secondary">Head of Sales</div>
+                                    <div class="mt-3">
+                                       <span class="badge bg-secondary-lt">Staff</span>
+                                    </div>
+                                 </div>
+                                 <div class="d-flex">
+                                    <a href="mailto:HAN00106644@hellospark.com" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+                                          <path d="M3 7l9 6l9 -6" />
+                                       </svg>
+                                       Email
+                                    </a>
+                                    <a href="#" class="card-btn">
+                                       <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                          <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                          <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                       </svg>
+                                       Call
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card-footer d-flex align-items-center pt-3">
+                           <div class="text-secondary">
+                              Showing <strong>1 to 20</strong> of 58 entries.
+                           </div>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                                 Previous
+                                 </a>
+                              </li>
+                              <li class="page-item active">
+                                 <a class="page-link" href="#">1</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">2</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">3</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">4</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">5</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link page-text" href="#">
+                                 Next
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- Footer -->
+            <footer class="footer footer-transparent d-print-none">
+               <div class="container-xl">
+                  <div class="row align-items-center justify-content-between">
+                     <div class="col-12 col-md-auto text-center text-md-start mb-2 mb-md-0">
+                        <span class="text-secondary">
+                        Copyright © 2026
+                        <a href="." class="link-secondary fw-semibold">Hellospark</a>
+                        · All rights reserved
+                        </span>
+                     </div>
+                     <div class="col-12 col-md-auto text-center text-md-end">
+                        <ul class="list-inline list-inline-dots mb-0 text-secondary">
+                           <li class="list-inline-item">Version <strong>v1.0.0</strong></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </footer>
+         </div>
+      </div>
+      <!-- Scripts -->
+      <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/litepicker/dist/litepicker.js"></script>
+      <script src="../static/js/admin-create-account.js"></script>
+      <script>
+         document.addEventListener("DOMContentLoaded", function () {
+           const el = document.querySelector("#select-tags");
+           if (!el) return;
+         
+           new TomSelect(el, {
+             plugins: ["remove_button"],
+             persist: false,
+             create: false,
+           });
+         });
+      </script>
+   </body>
+</html>

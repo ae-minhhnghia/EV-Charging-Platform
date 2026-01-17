@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Hellospark: Station Management</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" />
+      <link rel="stylesheet" href="../static/css/global.css" />
+      <link rel="shortcut icon" type="svg" href="../static/img/tab-icon.svg">
+   </head>
+   <body>
+      <div class="page">
+      <header class="navbar navbar-expand-md d-print-none">
+         <div class="container-xl">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <a href="#" aria-label="My Brand" class="navbar-brand navbar-brand-autodark me-3">
+            <img src="../static/img/admin-homepage-img/logo.svg" alt="My Brand" class="navbar-brand-image" />
+            </a>
+            <div class="navbar-nav flex-row order-md-last ms-auto">
+               <div class="nav-item d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0" aria-label="Toggle theme">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+                     </svg>
+                  </a>
+               </div>
+               <div class="nav-item dropdown d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0 position-relative" data-bs-toggle="dropdown" tabindex="-1" aria-label="Show notifications">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 5a2 2 0 0 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" />
+                        <path d="M9 17v1a3 3 0 0 0 6 0v-1" />
+                     </svg>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <span class="dropdown-header">Notifications</span>
+                     <a href="#" class="dropdown-item">New order received</a>
+                     <a href="#" class="dropdown-item">Station #12 offline</a>
+                     <div class="dropdown-divider"></div>
+                     <a href="#" class="dropdown-item text-center">View all</a>
+                  </div>
+               </div>
+               <div class="nav-item dropdown d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0 position-relative" data-bs-toggle="dropdown" tabindex="-1" aria-label="Show notifications">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-world">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                        <path d="M3.6 9h16.8" />
+                        <path d="M3.6 15h16.8" />
+                        <path d="M11.5 3a17 17 0 0 0 0 18" />
+                        <path d="M12.5 3a17 17 0 0 1 0 18" />
+                     </svg>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <span class="dropdown-header">LANGUAGES</span>
+                     <a href="#" class="dropdown-item">English</a>
+                     <a href="#" class="dropdown-item">Vietnamese</a>
+                  </div>
+               </div>
+               <div class="nav-item dropdown">
+                  <a href="#" class="nav-link d-flex lh-1 text-reset" data-bs-toggle="dropdown" aria-label="Open user menu">
+                     <span class="avatar avatar-sm bg-primary-lt rounded-circle position-relative">
+                     NM
+                     <span class="badge bg-success position-absolute bottom-0 end-0"></span>
+                     </span>
+                     <div class="d-none d-xl-block ps-2">
+                        <div>Nghia Minh</div>
+                        <div class="mt-1 small text-secondary">Manager</div>
+                     </div>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <a href="#" class="dropdown-item">Status</a>
+                     <a href="./profile.html" class="dropdown-item">Profile</a>
+                     <a href="#" class="dropdown-item">Feedback</a>
+                     <div class="dropdown-divider"></div>
+                     <a href="./settings.html" class="dropdown-item">Settings</a>
+                     <a href="admin-login.html" class="dropdown-item">Logout</a>
+                  </div>
+               </div>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar-menu">
+               <ul class="navbar-nav">
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-homepage.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-layout-dashboard">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M5 16h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                              <path d="M15 12h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M15 4h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-station-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-charging-pile">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M18 7l-1 1" />
+                              <path d="M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3" />
+                              <path d="M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14" />
+                              <path d="M9 11.5l-1.5 2.5h3l-1.5 2.5" />
+                              <path d="M3 20l12 0" />
+                              <path d="M4 8l10 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Station</span>
+                     </a>
+                  </li>
+                  <li class="nav-item active">
+                     <a class="nav-link" href="admin-product-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-dropbox">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7.5 10.625l-4.5 -2.813l4.5 -2.812l4.5 2.813m-4.5 2.812l4.5 -2.813m-4.5 2.813l-4.5 2.823l4.5 2.802m0 -5.625l4.5 2.823m0 -5.636l4.5 2.791l4.5 -2.812l-4.5 -2.791l-4.5 2.813m-4.5 8.438l4.5 -2.802m-4.5 2.802v1.123l4.5 2.627l4.5 -2.627v-1.123m-4.5 -2.802l4.5 -2.823l4.5 2.823l-4.5 2.802m-4.5 -2.802l4.5 2.802"/>
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Product</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-employee-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-users">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+                              <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                              <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Employee</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cash">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3" />
+                              <path d="M7 10a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8" />
+                              <path d="M12 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Finance</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </header>
+      <div class="page-wrapper">
+         <div class="page-header d-print-none">
+            <div class="container-xl">
+               <div class="row mb-3">
+                  <div class="col-12">
+                     <div class="input-icon">
+                        <input type="text" class="form-control" placeholder="Search…" />
+                        <span class="input-icon-addon">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                              <path d="M21 21l-6 -6" />
+                           </svg>
+                        </span>
+                     </div>
+                  </div>
+               </div>
+               <div class="row g-2 align-items-center">
+                  <div class="col">
+                     <div class="page-pretitle">Product Management</div>
+                     <h2 class="page-title">RECENT ACTIVITIES</h2>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="page-body">
+            <div class="container-xl">
+               <div class="row row-cards g-3">
+                  <!-- Recent Activities -->
+<div class="col-12 col-lg-12">
+   <div class="card">
+      <div class="card-header">
+         <h3 class="card-title">Recent Customer Activities</h3>
+      </div>
+      <div class="card-body card-body-scrollable" style="height: 550px; overflow-y: auto;">
+         <div class="divide-y">
+            
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-green-lt">NH</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Nguyen Van Hung</strong> placed a new order for 
+                        <strong>Beef Pho</strong> (x2).
+                     </div>
+                     <div class="text-secondary">Just now</div>
+                  </div>
+                  <div class="col-auto align-self-center">
+                     <div class="badge bg-success"></div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-blue-lt">TM</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Tran Thi Mai</strong> completed payment for 
+                        <strong>Special Combination Broken Rice</strong>.
+                     </div>
+                     <div class="text-secondary">5 minutes ago</div>
+                  </div>
+                  <div class="col-auto align-self-center">
+                     <div class="badge bg-primary"></div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-yellow-lt">LT</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Le Minh Tuan</strong> (Table #04) ordered 
+                        <strong>Hue Style Spicy Beef Noodle Soup</strong>.
+                     </div>
+                     <div class="text-secondary">12 minutes ago</div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-red-lt">PH</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Pham Thu Ha</strong> left a 5-star review for 
+                        <strong>Fried Rice With Roasted Chicken</strong>.
+                     </div>
+                     <div class="text-secondary">28 minutes ago</div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-purple-lt">VT</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Vo Duc Thang</strong> re-ordered 
+                        <strong>Fried Rice With Beef and Pickles</strong>.
+                     </div>
+                     <div class="text-secondary">45 minutes ago</div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-cyan-lt">DA</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Dang Ngoc Anh</strong> requested extra sauce for 
+                        <strong>Sweet and Sour Ribs Fried Rice</strong> (Takeaway).
+                     </div>
+                     <div class="text-secondary">1 hour ago</div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-orange-lt">NC</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Ngo Bao Chau</strong> cancelled the order for 
+                        <strong>Special Combination Fried Rice</strong>.
+                     </div>
+                     <div class="text-secondary">2 hours ago</div>
+                  </div>
+                  <div class="col-auto align-self-center">
+                     <div class="badge bg-danger"></div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-teal-lt">VN</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Vu Van Nam</strong> added 
+                        <strong>Chicken Noodle Soup</strong> to favorites.
+                     </div>
+                     <div class="text-secondary">Yesterday</div>
+                  </div>
+               </div>
+            </div>
+
+            <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-azure-lt">DH</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Doan Quang Huy</strong> commented on 
+                        <strong>Beef Pho</strong>: "The broth is authentic!".
+                     </div>
+                     <div class="text-secondary">Yesterday</div>
+                  </div>
+               </div>
+            </div>
+            
+             <div>
+               <div class="row">
+                  <div class="col-auto">
+                     <span class="avatar me-2 rounded bg-pink-lt">BL</span>
+                  </div>
+                  <div class="col">
+                     <div class="text-truncate">
+                        <strong>Bui Thi Lan</strong> used a voucher code for 
+                        <strong>Special Combination Broken Rice</strong>.
+                     </div>
+                     <div class="text-secondary">2 days ago</div>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+      </div>
+   </div>
+</div>
+                  <!-- Section: Hot Dishes -->
+                  <div class="col-12">
+                                    <div class="row g-2 align-items-center">
+                  <div class="col">
+                     <div class="page-pretitle">ALL PRODUCT</div>
+                     <h2 class="page-title">HOT DISHES</h2>
+                  </div>
+                  <div class="col-auto ms-auto d-print-none">
+                     <a href="admin-create-station.html" class="btn btn-primary d-none d-sm-inline-block">
+                        <svg
+                           xmlns="http://www.w3.org/2000/svg"
+                           class="icon"
+                           width="24"
+                           height="24"
+                           viewBox="0 0 24 24"
+                           stroke-width="2"
+                           stroke="currentColor"
+                           fill="none"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           >
+                           <line x1="12" y1="5" x2="12" y2="19" />
+                           <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                        Create New Product
+                     </a>
+                  </div>
+               </div>
+                  </div>
+                  <div class="col-12">
+                     <div class="row row-cards">
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/special-combination-broken-rice.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Special Combination Broken Rice</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                        
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/special-combination-fried-rice.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Special Combination Fried Rice</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/sweet-and-sour-ribs-fried-rice.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Sweet and Sour Ribs Fried Rice</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>  
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/fried-rice-with-beef-and-pickles.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Fried Rice With Beef and Pickles</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/fried-rice-with-roasted-chicken-leg.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Fried Rice With Roasted Chicken</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/beef-pho.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Beef Pho</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/chicken-noodle-soup.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Chicken Noodle Soup</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>         
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/hue-style-spicy-beef-noodle-soup.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Hue Style Spicy Beef Noodle Soup</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                                                               
+                     </div>
+                     <div class="card-footer d-flex align-items-center pt-3">
+                        <div class="text-secondary">
+                           Showing <strong>1 to 8</strong> of 10 entries.
+                        </div>
+                        <ul class="pagination m-0 ms-auto">
+                           <li class="page-item disabled">
+                              <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                              Previous
+                              </a>
+                           </li>
+                           <li class="page-item active">
+                              <a class="page-link" href="#">1</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link" href="#">2</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link page-text" href="#">
+                              Next
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <!-- Section: Coffee -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">COFFEE</h2>
+                     </div>
+                  </div>
+                  <div class="col-12">
+                     <div class="row row-cards">
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/vietnamese-iced-black-coffee.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Iced Black Coffee</a></h3>
+                                 <div class="text-secondary">59.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                        
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/vietnamese-iced-milk-coffee.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Iced Milk Coffee</a></h3>
+                                 <div class="text-secondary">59.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                                                            
+                     </div>
+                     <div class="card-footer d-flex align-items-center pt-3">
+                        <div class="text-secondary">
+                           Showing <strong>1 to 2</strong> of 2 entries.
+                        </div>
+                        <ul class="pagination m-0 ms-auto">
+                           <li class="page-item disabled">
+                              <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                              Previous
+                              </a>
+                           </li>
+                           <li class="page-item active">
+                              <a class="page-link" href="#">1</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link page-text" href="#">
+                              Next
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+<!-- Section: Freeze -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">FREEZE</h2>
+                     </div>
+                  </div>
+                  <div class="col-12">
+                     <div class="row row-cards">
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/freeze-matcha.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Freeze Matcha</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                        
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/freeze-caramel.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Freeze Caramel</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/freeze-cookie-chocolate.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Freeze Cookie Chocolate</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>  
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/freeze-chocolate.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Freeze Chocolate</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                                                              
+                     </div>
+                     <div class="card-footer d-flex align-items-center pt-3">
+                        <div class="text-secondary">
+                           Showing <strong>1 to 4</strong> of 4 entries.
+                        </div>
+                        <ul class="pagination m-0 ms-auto">
+                           <li class="page-item disabled">
+                              <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                              Previous
+                              </a>
+                           </li>
+                           <li class="page-item active">
+                              <a class="page-link" href="#">1</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link page-text" href="#">
+                              Next
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <!-- Section: Tea -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">TEA</h2>
+                     </div>
+                  </div>
+                  <div class="col-12">
+                     <div class="row row-cards">
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/lychee-jelly-tea.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Lychee Jelly Tea</a></h3>
+                                 <div class="text-secondary">59.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                        
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/peach-jelly-tea.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Peach Jelly Tea</a></h3>
+                                 <div class="text-secondary">59.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/golden-lotus-tea.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Golden Lotus Tea</a></h3>
+                                 <div class="text-secondary">59.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>  
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/longan-lotus-seed-tea.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Longan Lotus Seed Tea</a></h3>
+                                 <div class="text-secondary">59.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                                                              
+                     </div>
+                     <div class="card-footer d-flex align-items-center pt-3">
+                        <div class="text-secondary">
+                           Showing <strong>1 to 4</strong> of 4 entries.
+                        </div>
+                        <ul class="pagination m-0 ms-auto">
+                           <li class="page-item disabled">
+                              <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                              Previous
+                              </a>
+                           </li>
+                           <li class="page-item active">
+                              <a class="page-link" href="#">1</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link page-text" href="#">
+                              Next
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <!-- Section: BANH MI -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">BANH MI</h2>
+                     </div>
+                  </div>
+                  <div class="col-12">
+                     <div class="row row-cards">
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/ham-banh-mi.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Ham Banh Mi</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>                        
+                        <div class="col-md-6 col-lg-3">
+                           <div class="card">
+                              <div class="card-body p-4 text-center">
+                                 <span class="avatar avatar-xl mb-3 rounded" style="background-image: url('../static/img/special-banh-mi.png')"></span>                                    
+                                 <h3 class="m-0 mb-1"><a href="#">Special Banh Mi</a></h3>
+                                 <div class="text-secondary">69.000 VND</div>
+                              </div>
+                              <div class="d-flex">
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                                       <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+                                       <path d="M16 5l3 3" />
+                                    </svg>
+                                    Edit
+                                 </a>
+                                 <a href="#" class="card-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                       <path d="M12 9h.01" />
+                                       <path d="M11 12h1v4h1" />
+                                    </svg>
+                                    Details
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="card-footer d-flex align-items-center pt-3">
+                        <div class="text-secondary">
+                           Showing <strong>1 to 2</strong> of 2 entries.
+                        </div>
+                        <ul class="pagination m-0 ms-auto">
+                           <li class="page-item disabled">
+                              <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                              Previous
+                              </a>
+                           </li>
+                           <li class="page-item active">
+                              <a class="page-link" href="#">1</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link page-text" href="#">
+                              Next
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div> 
+                  <!-- Section: CAR DETAILING -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">CAR DETAILING</h2>
+                     </div>
+                  </div>
+                  <div class="col-12">
+                     <div class="row row-cards">
+<div class="col-md-6 col-lg-3">
+   <div class="card">
+      <div class="card-body p-4 text-center">
+         <span class="avatar avatar-xl mb-3 rounded bg-primary-lt text-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-wiper-wash">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M11 20a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+               <path d="M3 11l5.5 5.5a5 5 0 0 1 7 0l5.5 -5.5a12 12 0 0 0 -18 0" />
+               <path d="M12 20l0 -14" />
+               <path d="M4 6a4 4 0 0 1 .4 -1.8" />
+               <path d="M7 2.1a4 4 0 0 1 2 0" />
+               <path d="M12 6a4 4 0 0 0 -.4 -1.8" />
+               <path d="M12 6a4 4 0 0 1 .4 -1.8" />
+               <path d="M15 2.1a4 4 0 0 1 2 0" />
+               <path d="M20 6a4 4 0 0 0 -.4 -1.8" />
+            </svg>
+         </span>
+         <h3 class="m-0 mb-1"><a href="#">Car Wash</a></h3>
+         <div class="text-secondary">69.000 VND</div>
+      </div>
+      <div class="d-flex">
+         <a href="#" class="card-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+               <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+               <path d="M16 5l3 3" />
+            </svg>
+            Edit
+         </a>
+         <a href="#" class="card-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+               <path d="M12 9h.01" />
+               <path d="M11 12h1v4h1" />
+            </svg>
+            Details
+         </a>
+      </div>
+   </div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+   <div class="card">
+      <div class="card-body p-4 text-center">
+         <span class="avatar avatar-xl mb-3 rounded bg-primary-lt text-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-car-4wd">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M5 5a2 2 0 0 1 2 -2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2a2 2 0 0 1 -2 -2l0 -2" />
+               <path d="M5 17a2 2 0 0 1 2 -2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2a2 2 0 0 1 -2 -2l0 -2" />
+               <path d="M15 5a2 2 0 0 1 2 -2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2a2 2 0 0 1 -2 -2l0 -2" />
+               <path d="M15 17a2 2 0 0 1 2 -2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2a2 2 0 0 1 -2 -2l0 -2" />
+               <path d="M9 18h6" />
+               <path d="M9 6h6" />
+               <path d="M12 6.5v-.5v12" />
+            </svg>
+         </span>
+         <h3 class="m-0 mb-1"><a href="#">Tire Service</a></h3>
+         <div class="text-secondary">69.000 VND</div>
+      </div>
+      <div class="d-flex">
+         <a href="#" class="card-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+               <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+               <path d="M16 5l3 3" />
+            </svg>
+            Edit
+         </a>
+         <a href="#" class="card-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+               <path d="M12 9h.01" />
+               <path d="M11 12h1v4h1" />
+            </svg>
+            Details
+         </a>
+      </div>
+   </div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+   <div class="card">
+      <div class="card-body p-4 text-center">
+         <span class="avatar avatar-xl mb-3 rounded bg-primary-lt text-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-car-suv">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M7 14a3 3 0 1 1 -3 3l.005 -.176a3 3 0 0 1 2.995 -2.824m11 0a3 3 0 1 1 -3 3l.005 -.176a3 3 0 0 1 2.995 -2.824m-11 2a1 1 0 1 0 0 2a1 1 0 0 0 0 -2m11 0a1 1 0 1 0 0 2a1 1 0 0 0 0 -2m-3.562 -12a3 3 0 0 1 2.91 2.272l.433 1.728h2.219a3 3 0 0 1 2.995 2.824l.005 .176v3.02l-.01 .117a1 1 0 0 1 -.286 .575l-.107 .091l-.07 .049l-.076 .042l-.106 .046l-.017 .005l-.047 .016l-.108 .025l-.118 .013l-.08 .002l-.122 -.012l-.148 -.033l-.063 -.022a1 1 0 0 1 -.362 -.24l-.08 -.094a4 4 0 0 0 -3.2 -1.6a4 4 0 0 0 -3.2 1.6a1 1 0 0 1 -.8 .4h-3a1 1 0 0 1 -.8 -.4a3.998 3.998 0 0 0 -6.402 .002a1 1 0 1 1 -1.602 -1.198c.493 -.66 1.11 -1.2 1.804 -1.602v-2.792a1 1 0 0 1 .06 -.35l.042 -.1l2.004 -4.007a1 1 0 0 1 .894 -.553zm-12.438 2a1 1 0 0 1 1 1v4a1 1 0 0 1 -2 0v-4a1 1 0 0 1 1 -1m12.438 0h-3.438v2h4.718l-.31 -1.243a1 1 0 0 0 -.97 -.757m-5.438 0h-1.382l-1.001 2h2.383z" />
+            </svg>
+         </span>
+         <h3 class="m-0 mb-1"><a href="#">Interior Detailing</a></h3>
+         <div class="text-secondary">69.000 VND</div>
+      </div>
+      <div class="d-flex">
+         <a href="#" class="card-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-edit">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+               <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415" />
+               <path d="M16 5l3 3" />
+            </svg>
+            Edit
+         </a>
+         <a href="#" class="card-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon me-2 text-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+               <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+               <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+               <path d="M12 9h.01" />
+               <path d="M11 12h1v4h1" />
+            </svg>
+            Details
+         </a>
+      </div>
+   </div>
+</div>
+                     </div>
+                     <div class="card-footer d-flex align-items-center pt-3">
+                        <div class="text-secondary">
+                           Showing <strong>1 to 3</strong> of 3 entries.
+                        </div>
+                        <ul class="pagination m-0 ms-auto">
+                           <li class="page-item disabled">
+                              <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                              Previous
+                              </a>
+                           </li>
+                           <li class="page-item active">
+                              <a class="page-link" href="#">1</a>
+                           </li>
+                           <li class="page-item">
+                              <a class="page-link page-text" href="#">
+                              Next
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>                                   
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- Footer -->
+      <footer class="footer footer-transparent d-print-none">
+         <div class="container-xl">
+            <div class="row align-items-center justify-content-between">
+               <div class="col-12 col-md-auto text-center text-md-start mb-2 mb-md-0">
+                  <span class="text-secondary">
+                  Copyright © 2026
+                  <a href="." class="link-secondary fw-semibold">Hellospark</a>
+                  · All rights reserved
+                  </span>
+               </div>
+               <div class="col-12 col-md-auto text-center text-md-end">
+                  <ul class="list-inline list-inline-dots mb-0 text-secondary">
+                     <li class="list-inline-item">
+                        Version <strong>v1.0.0</strong>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/litepicker/dist/litepicker.js"></script>
+      <script src="../static/js/admin-create-station.js"></script>
+      <script>
+         document.addEventListener("DOMContentLoaded", function () {
+           new TomSelect("#select-tags", {
+             plugins: ["remove_button"],
+             persist: false,
+             create: false
+           });
+         });
+      </script>
+   </body>
+</html>

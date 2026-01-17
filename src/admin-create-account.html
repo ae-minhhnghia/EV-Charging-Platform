@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Hellospark: Employee Management</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" />
+      <link rel="stylesheet" href="../static/css/global.css" />
+      <link rel="shortcut icon" type="svg" href="../static/img/tab-icon.svg">
+   </head>
+   <body>
+      <div class="page">
+      <header class="navbar navbar-expand-md d-print-none">
+         <div class="container-xl">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <a href="#" aria-label="My Brand" class="navbar-brand navbar-brand-autodark me-3">
+            <img src="../static/img/admin-homepage-img/logo.svg" alt="My Brand" class="navbar-brand-image" />
+            </a>
+            <div class="navbar-nav flex-row order-md-last ms-auto">
+               <div class="nav-item d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0" aria-label="Toggle theme">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+                     </svg>
+                  </a>
+               </div>
+               <div class="nav-item dropdown d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0 position-relative" data-bs-toggle="dropdown" tabindex="-1" aria-label="Show notifications">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 5a2 2 0 0 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" />
+                        <path d="M9 17v1a3 3 0 0 0 6 0v-1" />
+                     </svg>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <span class="dropdown-header">Notifications</span>
+                     <a href="#" class="dropdown-item">New order received</a>
+                     <a href="#" class="dropdown-item">Station #12 offline</a>
+                     <div class="dropdown-divider"></div>
+                     <a href="#" class="dropdown-item text-center">View all</a>
+                  </div>
+               </div>
+               <div class="nav-item dropdown d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0 position-relative" data-bs-toggle="dropdown" tabindex="-1" aria-label="Show notifications">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-world">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                        <path d="M3.6 9h16.8" />
+                        <path d="M3.6 15h16.8" />
+                        <path d="M11.5 3a17 17 0 0 0 0 18" />
+                        <path d="M12.5 3a17 17 0 0 1 0 18" />
+                     </svg>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <span class="dropdown-header">LANGUAGES</span>
+                     <a href="#" class="dropdown-item">English</a>
+                     <a href="#" class="dropdown-item">Vietnamese</a>
+                  </div>
+               </div>
+               <div class="nav-item dropdown">
+                  <a href="#" class="nav-link d-flex lh-1 text-reset" data-bs-toggle="dropdown" aria-label="Open user menu">
+                     <span class="avatar avatar-sm bg-primary-lt rounded-circle position-relative">
+                     NM
+                     <span class="badge bg-success position-absolute bottom-0 end-0"></span>
+                     </span>
+                     <div class="d-none d-xl-block ps-2">
+                        <div>Nghia Minh</div>
+                        <div class="mt-1 small text-secondary">Manager</div>
+                     </div>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <a href="#" class="dropdown-item">Status</a>
+                     <a href="./profile.html" class="dropdown-item">Profile</a>
+                     <a href="#" class="dropdown-item">Feedback</a>
+                     <div class="dropdown-divider"></div>
+                     <a href="./settings.html" class="dropdown-item">Settings</a>
+                     <a href="admin-login.html" class="dropdown-item">Logout</a>
+                  </div>
+               </div>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar-menu">
+               <ul class="navbar-nav">
+                  <li class="nav-item active">
+                     <a class="nav-link" href="admin-homepage.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-layout-dashboard">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M5 16h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                              <path d="M15 12h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M15 4h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-station-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-charging-pile">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M18 7l-1 1" />
+                              <path d="M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3" />
+                              <path d="M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14" />
+                              <path d="M9 11.5l-1.5 2.5h3l-1.5 2.5" />
+                              <path d="M3 20l12 0" />
+                              <path d="M4 8l10 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Station</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-product-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-dropbox">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7.5 10.625l-4.5 -2.813l4.5 -2.812l4.5 2.813m-4.5 2.812l4.5 -2.813m-4.5 2.813l-4.5 2.823l4.5 2.802m0 -5.625l4.5 2.823m0 -5.636l4.5 2.791l4.5 -2.812l-4.5 -2.791l-4.5 2.813m-4.5 8.438l4.5 -2.802m-4.5 2.802v1.123l4.5 2.627l4.5 -2.627v-1.123m-4.5 -2.802l4.5 -2.823l4.5 2.823l-4.5 2.802m-4.5 -2.802l4.5 2.802"/>
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Product</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-employee-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-users">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+                              <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                              <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Employee</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cash">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3" />
+                              <path d="M7 10a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8" />
+                              <path d="M12 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Finance</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </header>
+      <div class="page-wrapper">
+         <div class="page-header d-print-none">
+            <div class="container-xl">
+               <div class="row mb-3">
+                  <div class="col-12">
+                     <div class="input-icon">
+                        <input type="text" class="form-control" placeholder="Search…" />
+                        <span class="input-icon-addon">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                              <path d="M21 21l-6 -6" />
+                           </svg>
+                        </span>
+                     </div>
+                  </div>
+               </div>
+               <div class="row g-2 align-items-center">
+                  <div class="col">
+                     <div class="page-pretitle">Employee Management</div>
+                     <h2 class="page-title">CREATE NEW ACCOUNT</h2>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="page-body">
+            <div class="container-xl">
+               <div class="row row-deck gx-3 gy-3">
+                  <!-- Section: Personal Information Form -->
+                  <div class="col-12 col-lg-6">
+                     <form class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Personal Information</h3>
+                        </div>
+                        <div class="card-body">
+                           <div class="row row-cards">
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">First Name</label>
+                                    <input type="text" class="form-control" placeholder="First Name" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" placeholder="Last Name" value="">
+                                 </div>
+                              </div>
+                              <div class="col-md-5">
+                                 <div class="mb-3">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="text" class="form-control" placeholder="(+84) 123 456 789" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-3">
+                                 <div class="mb-3">
+                                    <label class="form-label">Gender</label>
+                                    <select class="form-control form-select" id="gender-select">
+                                       <option value="MALE">Male</option>
+                                       <option value="FEMALE">Female</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-4">
+                                 <div class="mb-3">
+                                    <label class="form-label">Date of Birth</label>
+                                    <div class="input-icon">
+                                       <input class="form-control" placeholder="DD/MM/YYYY" id="dateofbirth" value="">
+                                       <span class="input-icon-addon">
+                                          <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                             <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                             <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12"></path>
+                                             <path d="M16 3v4"></path>
+                                             <path d="M8 3v4"></path>
+                                             <path d="M4 11h16"></path>
+                                             <path d="M11 15h1"></path>
+                                             <path d="M12 15v3"></path>
+                                          </svg>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Address</label>
+                                    <input type="text" class="form-control" placeholder="Address" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-4">
+                                 <div class="mb-3">
+                                    <label class="form-label">City</label>
+                                    <input type="text" class="form-control" placeholder="City" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-3">
+                                 <div class="mb-3">
+                                    <label class="form-label">Postal Code</label>
+                                    <input type="text" class="form-control" placeholder="ZIP Code" value="">
+                                 </div>
+                              </div>
+                              <div class="col-md-5">
+                                 <div class="mb-3">
+                                    <label class="form-label">Country</label>
+                                    <input type="text" class="form-control" disabled placeholder="Country" value="Vietnam">
+                                 </div>
+                              </div>
+                              <div class="col-md-12">
+                                 <div class="mb-3 mb-0">
+                                    <label class="form-label">Distinguishing Features</label>
+                                    <textarea rows="1" class="form-control" placeholder="Summary of distinguishing features"></textarea>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+                  <!-- Section: Account & Employment Details Form -->
+                  <div class="col-12 col-lg-6">
+                     <form class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Account & Employment Details</h3>
+                        </div>
+                        <div class="card-body">
+                           <div class="row row-cards">
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Work Location</label>
+                                    <select class="form-control form-select" id="work-location-select">
+                                       <option value="HAN">Station 1: No 276, Nguyen Xien Street, Thanh Xuan District, Ha Noi City</option>
+                                       <option value="HCM">Station 2: No 123, Le Duan Street, District 1, Ho Chi Minh City</option>
+                                       <option value="HCM">Station 3: No 456, Tran Hung Dao Street, District 5, Ho Chi Minh City</option>
+                                       <option value="DAN">Station 4: No 789, Hai Ba Trung Street, Da Nang City</option>
+                                       <option value="HAI">Station 5: No 321, Le Loi Street, Hai Phong City</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-3">
+                                 <div class="mb-3">
+                                    <label class="form-label">Role</label>
+                                    <select class="form-control form-select">
+                                       <option value="AD">Admin</option>
+                                       <option value="MANA">Manager</option>
+                                       <option value="STAFF">Staff</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-4">
+                                 <div class="mb-3">
+                                    <label class="form-label">Job Title</label>
+                                    <input type="email" class="form-control" placeholder="e.g., Senior Developer" value="">
+                                 </div>
+                              </div>
+                              <div class="col-md-5">
+                                 <div class="mb-3">
+                                    <label class="form-label">Department</label>
+                                    <input type="text" class="form-control" placeholder="e.g., Marketing, Sales, IT" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-6">
+                                 <div class="mb-3">
+                                    <label class="form-label">Employment Type</label>
+                                    <select class="form-control form-select">
+                                       <option value="FULL">Full-time</option>
+                                       <option value="PART">Part-time</option>
+                                       <option value="CONTRACT">Contract</option>
+                                       <option value="INTERN">Internship</option>
+                                       <option value="REMOTE">Remote</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-6">
+                                 <div class="mb-3">
+                                    <label class="form-label">Join Date</label>
+                                    <div class="input-icon">
+                                       <input class="form-control" placeholder="DD/MM/YYYY" id="joindate" value="">
+                                       <span class="input-icon-addon">
+                                          <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                             <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                             <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12"></path>
+                                             <path d="M16 3v4"></path>
+                                             <path d="M8 3v4"></path>
+                                             <path d="M4 11h16"></path>
+                                             <path d="M11 15h1"></path>
+                                             <path d="M12 15v3"></path>
+                                          </svg>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-6">
+                                 <div class="mb-3">
+                                    <label class="form-label">Employee ID</label>
+                                    <div class="input-group">
+                                       <input type="text" id="employee-id-input" class="form-control" placeholder="00120200xxxx" readonly>
+                                       <button class="btn btn-outline-primary" type="button" onclick="handleGenerateData()">
+                                          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-refresh" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                             <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                             <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4"></path>
+                                             <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4"></path>
+                                          </svg>
+                                          Generate ID
+                                       </button>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-6">
+                                 <div class="mb-3">
+                                    <label class="form-label">Work Email</label>
+                                    <input type="email" id="work-email-input" class="form-control" placeholder="Please generate employee ID first" readonly>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">
+                                    Password
+                                    <span class="form-label-description">
+                                    </span>
+                                    </label>
+                                    <div class="input-group input-group-flat">
+                                       <input type="password" class="form-control" placeholder="At least 1 uppercase letter and 1 special character required." autocomplete="off">
+                                       <span class="input-group-text">
+                                          <a href="#" class="link-secondary" data-bs-toggle="tooltip" aria-label="Show password" data-bs-original-title="Show password">
+                                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon icon-1">
+                                                <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+                                                <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"></path>
+                                             </svg>
+                                          </a>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">
+                                    Confirm Password
+                                    <span class="form-label-description">
+                                    </span>
+                                    </label>
+                                    <div class="input-group input-group-flat">
+                                       <input type="password" class="form-control" placeholder="At least 1 uppercase letter and 1 special character required." autocomplete="off">
+                                       <span class="input-group-text">
+                                          <a href="#" class="link-secondary" data-bs-toggle="tooltip" aria-label="Show password" data-bs-original-title="Show password">
+                                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon icon-1">
+                                                <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+                                                <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"></path>
+                                             </svg>
+                                          </a>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+                  <!-- Section: Compensation & Benefits Form -->
+                  <div class="col-12 col-lg-12">
+                     <form class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Compensation & Benefits</h3>
+                        </div>
+                        <div class="card-body">
+                           <div class="row row-cards">
+                              <div class="col-sm-6 col-md-6">
+                                 <div class="mb-3">
+                                    <label class="form-label">Basic Salary</label>
+                                    <input type="text" class="form-control" placeholder="e.g., 15,000,000 VND" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-6">
+                                 <div class="mb-3">
+                                    <label class="form-label">Tax ID</label>
+                                    <input type="text" class="form-control" placeholder="e.g., 0106208569" value="">
+                                 </div>
+                              </div>
+                              <div class="col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Payment Method</label>
+                                    <div class="form-selectgroup form-selectgroup-boxes d-flex flex-column">
+                                       <label class="form-selectgroup-item flex-fill">
+                                          <input type="radio" name="form-payment" value="visa" class="form-selectgroup-input">
+                                          <div class="form-selectgroup-label d-flex align-items-center p-3">
+                                             <div class="me-3">
+                                                <span class="form-selectgroup-check"></span>
+                                             </div>
+                                             <div class="form-selectgroup-label-content d-flex align-items-center">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="me-2" width="32" height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="none" fill="none">
+                                                   <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                   <path d="M3 10l1 10h16l1 -10z" fill="#1A1F71"/>
+                                                   <path d="M7 10l.5 10h1l.5 -10h-2z" fill="#F79E1B"/>
+                                                   <text x="4" y="17" fill="white" style="font: bold 6px sans-serif;">VISA</text>
+                                                </svg>
+                                                <span>Visa</span>
+                                             </div>
+                                          </div>
+                                       </label>
+                                       <label class="form-selectgroup-item flex-fill">
+                                          <input type="radio" name="form-payment" value="mastercard" class="form-selectgroup-input" checked>
+                                          <div class="form-selectgroup-label d-flex align-items-center p-3">
+                                             <div class="me-3">
+                                                <span class="form-selectgroup-check"></span>
+                                             </div>
+                                             <div class="form-selectgroup-label-content d-flex align-items-center">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="me-2" width="32" height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                                   <circle cx="9" cy="12" r="6" fill="#EB001B" stroke="none" opacity="0.8"/>
+                                                   <circle cx="15" cy="12" r="6" fill="#F79E1B" stroke="none" opacity="0.8"/>
+                                                </svg>
+                                                <span>Mastercard</span>
+                                             </div>
+                                          </div>
+                                       </label>
+                                       <label class="form-selectgroup-item flex-fill">
+                                          <input type="radio" name="form-payment" value="paypal" class="form-selectgroup-input">
+                                          <div class="form-selectgroup-label d-flex align-items-center p-3">
+                                             <div class="me-3">
+                                                <span class="form-selectgroup-check"></span>
+                                             </div>
+                                             <div class="form-selectgroup-label-content d-flex align-items-center">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="me-2" width="32" height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="none" fill="none">
+                                                   <path d="M7 3h7c3 0 5 2 5 5s-2 5 -5 5h-3l-1 6h-3l2 -16z" fill="#003087"/>
+                                                   <path d="M10 9h6c2 0 3.5 1.5 3.5 3.5s-1.5 3.5 -3.5 3.5h-2.5l-.5 3h-3l1 -10z" fill="#009CDE" opacity="0.8"/>
+                                                </svg>
+                                                <span>PayPal Account</span>
+                                             </div>
+                                          </div>
+                                       </label>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Bank Name</label>
+                                    <input type="text" class="form-control" placeholder="Bank Name" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-8">
+                                 <div class="mb-3">
+                                    <label class="form-label">Account Number</label>
+                                    <input type="text" class="form-control" placeholder="Account Number" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-4">
+                                 <div class="mb-3">
+                                    <label class="form-label">Pay Cycle</label>
+                                    <select class="form-control form-select">
+                                       <option value="MONTHLY">Monthly</option>
+                                       <option value="WEEKLY">Weekly</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+                  <!-- Section: Emergency Contact -->
+                  <div class="col-12 col-lg-12">
+                     <form class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Emergency Contact</h3>
+                        </div>
+                        <div class="card-body">
+                           <div class="row row-cards">
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Emergency Contact Name</label>
+                                    <input type="text" class="form-control" placeholder="Full Name" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Relationship</label>
+                                    <input type="text" class="form-control" placeholder="e.g., Spouse, Parent, Sibling, Friend" value="">
+                                 </div>
+                              </div>
+                              <div class="col-sm-6 col-md-12">
+                                 <div class="mb-3">
+                                    <label class="form-label">Emergency Contact Phone</label>
+                                    <input type="text" class="form-control" placeholder="(+84) 123 456 789" value="">
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <label class="form-check mb-0">
+                           <input class="form-check-input" type="checkbox" id="confirm-check">
+                           <span class="form-check-label">I confirm that the information provided is accurate</span>
+                           </label>
+                           <div class="ms-auto">
+                              <button type="button" class="btn btn-primary" id="btn-submit" disabled onclick="handleCreateAndRedirect()">
+                                 <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user-plus" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                    <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0"></path>
+                                    <path d="M16 19h6"></path>
+                                    <path d="M19 16v6"></path>
+                                    <path d="M6 21v-2a4 4 0 0 1 4 -4h4"></path>
+                                 </svg>
+                                 Create Account
+                              </button>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- Footer -->
+      <footer class="footer footer-transparent d-print-none">
+         <div class="container-xl">
+            <div class="row align-items-center justify-content-between">
+               <div class="col-12 col-md-auto text-center text-md-start mb-2 mb-md-0">
+                  <span class="text-secondary">
+                  Copyright © 2026
+                  <a href="." class="link-secondary fw-semibold">Hellospark</a>
+                  · All rights reserved
+                  </span>
+               </div>
+               <div class="col-12 col-md-auto text-center text-md-end">
+                  <ul class="list-inline list-inline-dots mb-0 text-secondary">
+                     <li class="list-inline-item">
+                        Version <strong>v1.0.0</strong>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/litepicker/dist/litepicker.js"></script>
+      <script src="../static/js/admin-create-account.js"></script>
+      <script>
+         document.addEventListener("DOMContentLoaded", function () {
+           new TomSelect("#select-tags", {
+             plugins: ["remove_button"],
+             persist: false,
+             create: false
+           });
+         });
+      </script>
+   </body>
+</html>

@@ -1,0 +1,2410 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Hellospark</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" />
+      <link rel="stylesheet" href="../static/css/global.css" />
+      <link rel="shortcut icon" type="svg" href="../static/img/tab-icon.svg">
+   </head>
+   <body>
+      <div class="page">
+      <header class="navbar navbar-expand-md d-print-none">
+         <div class="container-xl">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <a href="#" aria-label="My Brand" class="navbar-brand navbar-brand-autodark me-3">
+            <img src="../static/img/admin-homepage-img/logo.svg" alt="My Brand" class="navbar-brand-image" />
+            </a>
+            <div class="navbar-nav flex-row order-md-last ms-auto">
+               <div class="nav-item d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0" aria-label="Toggle theme">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+                     </svg>
+                  </a>
+               </div>
+               <div class="nav-item dropdown d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0 position-relative" data-bs-toggle="dropdown" tabindex="-1" aria-label="Show notifications">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 5a2 2 0 0 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" />
+                        <path d="M9 17v1a3 3 0 0 0 6 0v-1" />
+                     </svg>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <span class="dropdown-header">Notifications</span>
+                     <a href="#" class="dropdown-item">New order received</a>
+                     <a href="#" class="dropdown-item">Station #12 offline</a>
+                     <div class="dropdown-divider"></div>
+                     <a href="#" class="dropdown-item text-center">View all</a>
+                  </div>
+               </div>
+               <div class="nav-item dropdown d-none d-md-flex me-2">
+                  <a href="#" class="nav-link px-0 position-relative" data-bs-toggle="dropdown" tabindex="-1" aria-label="Show notifications">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-world">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                        <path d="M3.6 9h16.8" />
+                        <path d="M3.6 15h16.8" />
+                        <path d="M11.5 3a17 17 0 0 0 0 18" />
+                        <path d="M12.5 3a17 17 0 0 1 0 18" />
+                     </svg>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <span class="dropdown-header">LANGUAGES</span>
+                     <a href="#" class="dropdown-item">English</a>
+                     <a href="#" class="dropdown-item">Vietnamese</a>
+                  </div>
+               </div>
+               <div class="nav-item dropdown">
+                  <a href="#" class="nav-link d-flex lh-1 text-reset" data-bs-toggle="dropdown" aria-label="Open user menu">
+                     <span class="avatar avatar-sm bg-primary-lt rounded-circle position-relative">
+                     NM
+                     <span class="badge bg-success position-absolute bottom-0 end-0"></span>
+                     </span>
+                     <div class="d-none d-xl-block ps-2">
+                        <div>Nghia Minh</div>
+                        <div class="mt-1 small text-secondary">Manager</div>
+                     </div>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                     <a href="#" class="dropdown-item">Status</a>
+                     <a href="./profile.html" class="dropdown-item">Profile</a>
+                     <a href="#" class="dropdown-item">Feedback</a>
+                     <div class="dropdown-divider"></div>
+                     <a href="./settings.html" class="dropdown-item">Settings</a>
+                     <a href="admin-login.html" class="dropdown-item">Logout</a>
+                  </div>
+               </div>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar-menu">
+               <ul class="navbar-nav">
+                  <li class="nav-item active">
+                     <a class="nav-link" href="admin-homepage.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-layout-dashboard">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M5 16h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                              <path d="M15 12h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+                              <path d="M15 4h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-station-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-charging-pile">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M18 7l-1 1" />
+                              <path d="M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3" />
+                              <path d="M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14" />
+                              <path d="M9 11.5l-1.5 2.5h3l-1.5 2.5" />
+                              <path d="M3 20l12 0" />
+                              <path d="M4 8l10 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Station</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-product-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-dropbox">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7.5 10.625l-4.5 -2.813l4.5 -2.812l4.5 2.813m-4.5 2.812l4.5 -2.813m-4.5 2.813l-4.5 2.823l4.5 2.802m0 -5.625l4.5 2.823m0 -5.636l4.5 2.791l4.5 -2.812l-4.5 -2.791l-4.5 2.813m-4.5 8.438l4.5 -2.802m-4.5 2.802v1.123l4.5 2.627l4.5 -2.627v-1.123m-4.5 -2.802l4.5 -2.823l4.5 2.823l-4.5 2.802m-4.5 -2.802l4.5 2.802"/>
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Product</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="admin-employee-management.html">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-users">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+                              <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                              <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Employee</span>
+                     </a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#">
+                        <span class="nav-link-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cash">
+                              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                              <path d="M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3" />
+                              <path d="M7 10a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8" />
+                              <path d="M12 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+                           </svg>
+                        </span>
+                        <span class="nav-link-title">Finance</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </header>
+      <div class="page-wrapper">
+         <div class="page-header d-print-none">
+            <div class="container-xl">
+               <div class="row mb-3">
+                  <div class="col-12">
+                     <div class="input-icon">
+                        <input type="text" class="form-control" placeholder="Search…" />
+                        <span class="input-icon-addon">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                              <path d="M21 21l-6 -6" />
+                           </svg>
+                        </span>
+                     </div>
+                  </div>
+               </div>
+               <div class="row g-2 align-items-center">
+                  <div class="col">
+                     <div class="page-pretitle">Overview</div>
+                     <h2 class="page-title">DASHBOARD</h2>
+                  </div>
+                  <div class="col-auto ms-auto d-print-none">
+                     <div class="btn-list">
+                        <a href="#" class="btn btn-success d-none d-sm-inline">Clock In</a>
+                        <a href="#" class="btn btn-danger d-none d-sm-inline">Clock Out</a>
+                        <a href="#" class="btn btn-primary d-none d-sm-inline-block" data-bs-toggle="modal" data-bs-target="#modal-report">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="12" y1="5" x2="12" y2="19" />
+                              <line x1="5" y1="12" x2="19" y2="12" />
+                           </svg>
+                           Create New Reminder
+                        </a>
+                        <a href="admin-create-account.html" class="btn btn-primary d-none d-sm-inline-block">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="12" y1="5" x2="12" y2="19" />
+                              <line x1="5" y1="12" x2="19" y2="12" />
+                           </svg>
+                           Create New Account
+                        </a>
+                        <a href="#" class="btn btn-primary d-sm-none btn-icon" aria-label="Create">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none">
+                              <line x1="12" y1="5" x2="12" y2="19" />
+                              <line x1="5" y1="12" x2="19" y2="12" />
+                           </svg>
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="page-body">
+            <div class="container-xl">
+               <div class="row row-deck gx-3 gy-3">
+                  <!-- Card 1: Welcome card -->
+                  <div class="col-12 col-md-6">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="row gy-3">
+                                 <div class="col-12 col-sm d-flex flex-column">
+                                    <h3 class="h2">Welcome back, Nghia Minh</h3>
+                                    <p class="text-secondary">You have 3 new messages and 6 new notifications.</p>
+                                    <div class="row g-5 mt-auto">
+                                       <div class="col-auto">
+                                          <div class="subheader">Total Customer</div>
+                                          <div class="d-flex align-items-baseline">
+                                             <div class="h3 me-2">3,036</div>
+                                             <div class="me-auto">
+                                                <span class="text-green d-inline-flex align-items-center lh-1">
+                                                   7%
+                                                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon ms-0 icon-sm">
+                                                      <path d="M12 5l0 14"></path>
+                                                      <path d="M18 11l-6 -6"></path>
+                                                      <path d="M6 11l6 -6"></path>
+                                                   </svg>
+                                                </span>
+                                             </div>
+                                          </div>
+                                          <div class="progress progress-sm">
+                                             <div class="progress-bar bg-success" style="width: 75%" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="75% Complete">
+                                                <span class="visually-hidden">75% Complete</span>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-auto">
+                                          <div class="subheader">Growth Rate</div>
+                                          <div class="d-flex align-items-baseline">
+                                             <div class="h3 me-2">78,4%</div>
+                                             <div class="me-auto">
+                                                <span class="text-red d-inline-flex align-items-center lh-1">
+                                                   -1%
+                                                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon ms-0 icon-sm">
+                                                      <path d="M12 5l0 14"></path>
+                                                      <path d="M18 13l-6 6"></path>
+                                                      <path d="M6 13l6 6"></path>
+                                                   </svg>
+                                                </span>
+                                             </div>
+                                          </div>
+                                          <div class="progress progress-sm">
+                                             <div class="progress-bar bg-danger" style="width: 78%" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="78% Complete">
+                                                <span class="visually-hidden">78% Complete</span>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-auto d-flex justify-content-center align-items-center">
+                                    <a href="./illustrations.html">
+                                    <img src="../static/illustrations-svg/light/calendar.png" alt="Illustration" height="200" class="img-fluid" style="max-width: 260px;" />
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 2: Active ports-->
+                  <div class="col-12 col-md-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="col-12 d-flex align-items-center">
+                                 <h3 class="subheader mb-0">ACTIVE PORTS</h3>
+                                 <div class="ms-auto text-secondary font-weight-bold">
+                                    22/30
+                                 </div>
+                              </div>
+                              <div id="chart-active-charging-port" class="position-relative"></div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 3: Revenue mix -->
+                  <div class="col-12 col-md-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="col-12 d-flex align-items-center">
+                                 <h3 class="subheader mb-0">REVENUE MIX</h3>
+                                 <div class="ms-auto dropdown">
+                                    <a class="dropdown-toggle text-secondary" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Last 30 days
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                       <a class="dropdown-item" href="#">Today</a>
+                                       <a class="dropdown-item" href="#">Last 7 days</a>
+                                       <a class="dropdown-item" href="#">Last 30 days</a>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div id="chart-revenue-mix" class="position-relative" style="height: 200px;"></div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 4: New accounts -->
+                  <div class="col-12 col-md-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="col-12 d-flex align-items-center">
+                                 <h3 class="subheader mb-0">NEW ACCOUNTS</h3>
+                                 <div class="ms-auto dropdown">
+                                    <a class="dropdown-toggle text-secondary" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Last 30 days
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                       <a class="dropdown-item" href="#">Today</a>
+                                       <a class="dropdown-item" href="#">Last 7 days</a>
+                                       <a class="dropdown-item" href="#">Last 30 days</a>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-12 d-flex flex-column">
+                                 <div class="d-flex align-items-baseline">
+                                    <div class="h1 mb-0 me-2" id="total-new-accounts">1,676</div>
+                                    <div class="me-auto">
+                                       <span class="text-red d-inline-flex align-items-center lh-1">
+                                          9%
+                                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm ms-1">
+                                             <path d="M12 5v14"></path>
+                                             <path d="M6 13l6 6"></path>
+                                             <path d="M18 13l-6 6"></path>
+                                          </svg>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="chart-new-accounts" class="position-relative rounded-bottom-3 chart-sm"></div>
+                     </div>
+                  </div>
+                  <!-- Card 5: Total accounts -->
+                  <div class="col-12 col-md-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="col-12 d-flex align-items-center">
+                                 <h3 class="subheader mb-0">TOTAL ACCOUNTS</h3>
+                                 <div class="ms-auto dropdown">
+                                    <a class="dropdown-toggle text-secondary" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Last 30 days
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                       <a class="dropdown-item" href="#">Today</a>
+                                       <a class="dropdown-item" href="#">Last 7 days</a>
+                                       <a class="dropdown-item" href="#">Last 30 days</a>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-12 d-flex flex-column">
+                                 <div class="d-flex align-items-baseline">
+                                    <div class="h1 mb-0 me-2" id="total-accounts">3,520</div>
+                                    <div class="me-auto">
+                                       <span class="text-green d-inline-flex align-items-center lh-1">
+                                          45%
+                                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm ms-1">
+                                             <path d="M12 5l0 14"></path>
+                                             <path d="M18 11l-6 -6"></path>
+                                             <path d="M6 11l6 -6"></path>
+                                          </svg>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="chart-total-accounts"></div>
+                     </div>
+                  </div>
+                  <!-- Card 6: Revenue -->
+                  <div class="col-12 col-md-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="col-12 d-flex align-items-center">
+                                 <h3 class="subheader mb-0">REVENUE</h3>
+                                 <div class="ms-auto dropdown">
+                                    <a class="dropdown-toggle text-secondary" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Last 30 days
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                       <a class="dropdown-item" href="#">Today</a>
+                                       <a class="dropdown-item" href="#">Last 7 days</a>
+                                       <a class="dropdown-item" href="#">Last 30 days</a>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-12 d-flex flex-column">
+                                 <div class="d-flex align-items-baseline">
+                                    <div class="h1 mb-0 me-2">63,000,000 VND</div>
+                                    <div class="me-auto">
+                                       <span class="text-green d-inline-flex align-items-center lh-1">
+                                          18%
+                                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm ms-1">
+                                             <path d="M12 5l0 14"></path>
+                                             <path d="M18 11l-6 -6"></path>
+                                             <path d="M6 11l6 -6"></path>
+                                          </svg>
+                                       </span>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="chart-revenue-mini" class="position-relative rounded-bottom-3 chart-sm"></div>
+                     </div>
+                  </div>
+                  <!-- Card 7: Profit -->
+                  <div class="col-12 col-md-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row gy-3">
+                              <div class="col-12 d-flex align-items-center">
+                                 <h3 class="subheader mb-0">PROFIT</h3>
+                                 <div class="ms-auto dropdown">
+                                    <a class="dropdown-toggle text-secondary" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Last 30 days
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                       <a class="dropdown-item" href="#">Today</a>
+                                       <a class="dropdown-item" href="#">Last 7 days</a>
+                                       <a class="dropdown-item" href="#">Last 30 days</a>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-12 d-flex flex-column">
+                                 <div class="d-flex align-items-baseline">
+                                    <div class="h1 mb-0 me-2">36,360,000 VND</div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="d-flex align-items-center mt-2">
+                              <div class="text-primary">Profit target:</div>
+                              <div class="ms-auto">
+                                 <span class="d-inline-flex align-items-center text-primary lh-1">
+                                 72,720,000 VND
+                                 </span>
+                              </div>
+                           </div>
+                           <div class="d-flex align-items-center mt-2">
+                              <div class="text-primary">Profit achievement:</div>
+                              <div class="ms-auto">
+                                 <span class="d-inline-flex align-items-center text-primary lh-1">
+                                 50%
+                                 </span>
+                              </div>
+                           </div>
+                           <div class="progress progress-sm mt-2">
+                              <div class="progress-bar bg-primary" style="width: 50%" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="50% Complete">
+                                 <span class="visually-hidden">50% Complete</span>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Section: Performance & Engagement -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">PERFORMANCE & ENGAGEMENT</h2>
+                        <div class="dropdown ms-auto">
+                           <a
+                              class="dropdown-toggle text-secondary"
+                              href="#"
+                              data-bs-toggle="dropdown"
+                              aria-haspopup="true"
+                              aria-expanded="false"
+                              >
+                           Today
+                           </a>
+                           <div class="dropdown-menu dropdown-menu-end">
+                              <a class="dropdown-item" href="#">Today</a>
+                              <a class="dropdown-item" href="#">Last 7 days</a>
+                              <a class="dropdown-item" href="#">Last 30 days</a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 8: Vehicle arrivals -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-car">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                       <path d="M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                       <path d="M5 17h-2v-6l2 -5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5" />
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Vehicle Arrivals
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    + 36 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 9: Tickets sold -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Economy Tickets:</b><br/>18 Tickets<br/><b>Business Tickets:</b><br/>12 Tickets<br/><b>First Class Tickets:</b><br/>6 Tickets<br/><b>Single Tickets:</b><br/>21 Tickets">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-ticket">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M15 5l0 2" />
+                                       <path d="M15 11l0 2" />
+                                       <path d="M15 17l0 2" />
+                                       <path d="M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-3a2 2 0 0 0 0 -4v-3a2 2 0 0 1 2 -2" />
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Tickets Sold
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    + 57 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 10: Food & Beverage orders -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Food:</b><br/>22 Orders<br/><b>Beverage:</b><br/>44 Orders">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cup">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M5 11h14v-3h-14l0 3" />
+                                       <path d="M17.5 11l-1.5 10h-8l-1.5 -10" />
+                                       <path d="M6 8v-1a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v1" />
+                                       <path d="M15 5v-2" />
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Food & Beverage Orders
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    + 66 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 11: Car detailing services -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-wiper-wash">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                       <path d="M11 20a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+                                       <path d="M3 11l5.5 5.5a5 5 0 0 1 7 0l5.5 -5.5a12 12 0 0 0 -18 0" />
+                                       <path d="M12 20l0 -14" />
+                                       <path d="M4 6a4 4 0 0 1 .4 -1.8" />
+                                       <path d="M7 2.1a4 4 0 0 1 2 0" />
+                                       <path d="M12 6a4 4 0 0 0 -.4 -1.8" />
+                                       <path d="M12 6a4 4 0 0 1 .4 -1.8" />
+                                       <path d="M15 2.1a4 4 0 0 1 2 0" />
+                                       <path d="M20 6a4 4 0 0 0 -.4 -1.8" />
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Car Detailing Services
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    + 21 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 12: Energy consumption -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Total This Month:</b><br/>12,280 kWh">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-bolt" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Energy Consumption
+                                 </div>
+                                 <div class="font-weight-medium">
+                                    415 kWh
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 13: Average rating -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-star" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873z"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Average Rating
+                                 </div>
+                                 <div class="font-weight-medium">
+                                    4.8 / 5.0                        
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 14: Avg. per session -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-hourglass" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M6.5 7h11"></path>
+                                       <path d="M6.5 17h11"></path>
+                                       <path d="M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z"></path>
+                                       <path d="M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Avg. per Session
+                                 </div>
+                                 <div class="font-weight-medium">
+                                    45 Mins
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 15: Maintenance needed -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Location:</b><br/>- No. 276, Nguyen Xien Street, Thanh Xuan Destrict, Hanoi City <br/>- No. 45, Lang Ha Street, Dong Da District, Hanoi City">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-danger text-white avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-tool" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-danger text-secondary">
+                                    Maintenance Needed 
+                                 </div>
+                                 <div class="text-danger font-weight-medium">
+                                    02 Stations
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 16: Visits -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Total Visits:</b><br/>8,910">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-world" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+                                       <path d="M3.6 9h16.8"></path>
+                                       <path d="M3.6 15h16.8"></path>
+                                       <path d="M11.5 3a17 17 0 0 0 0 18"></path>
+                                       <path d="M12.5 3a17 17 0 0 1 0 18"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Website Visits
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    + 360 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 17: Facebook -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Total Followers:</b><br/>22,195">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-facebook" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Facebook Followers
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    +1,332 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 18: Instagram -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Total Followers:</b><br/>12,345">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-instagram" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" >
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z"></path>
+                                       <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
+                                       <path d="M16.5 7.5l0 .01"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    Instagram Followers
+                                 </div>
+                                 <div class="text-red font-weight-medium">
+                                    -45 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 19: TikTok -->
+                  <div class="col-md-6 col-lg-3">
+                     <div class="card">
+                        <div class="card-body" data-bs-toggle="tooltip"
+                           data-bs-placement="top"
+                           data-bs-html="true"
+                           title="<b>Total Followers:</b><br/>32,000">
+                           <div class="row align-items-center">
+                              <div class="col-auto">
+                                 <span class="bg-primary-lt avatar avatar-square">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-tiktok" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                       <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                       <path d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"></path>
+                                    </svg>
+                                 </span>
+                              </div>
+                              <div class="col">
+                                 <div class="text-secondary">
+                                    TikTok Followers
+                                 </div>
+                                 <div class="text-green font-weight-medium">
+                                    + 1,800 today
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Section: Tasks Management -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">TASK MANAGEMENT</h2>
+                        <a href="#" class="btn btn-sm btn-ghost-secondary ms-auto">
+                        View All
+                        </a>
+                     </div>
+                  </div>
+                  <!-- Card 20: In progress tasks -->
+                  <div class="col-12 col-lg-6">
+                     <div class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">In Progress</h3>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table table-vcenter card-table">
+                              <thead>
+                                 <tr>
+                                    <th style="width: 30%">Process Name</th>
+                                    <th style="width: 25%" class="d-none d-xl-table-cell">Assigned To</th>
+                                    <th style="width: 15%" class="d-none d-xxl-table-cell">Status</th>
+                                    <th style="width: 10%">Priority</th>
+                                    <th style="width: auto" class="text-end"></th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Review Monthly Report</span>
+                                          <span class="text-secondary small text-truncate">Financial consolidation</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-primary-lt">MN</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Minh Nghia</div>
+                                             <div class="text-secondary text-truncate small">Manager</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="status-dot bg-secondary me-2"></span>
+                                          <span class="text-secondary">Pending</span>
+                                       </div>
+                                    </td>
+                                    <td><span class="badge bg-red-lt">High</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Ping</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Guest Check-in Flow</span>
+                                          <span class="text-secondary small text-truncate">Optimizing peak hours</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-pink-lt">TM</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Luong Thi Tra My</div>
+                                             <div class="text-secondary text-truncate small">Receptionist</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="status-dot status-dot-animated bg-green me-2"></span>
+                                          <span class="text-green">Online</span>
+                                       </div>
+                                    </td>
+                                    <td><span class="badge bg-yellow-lt">Med</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Social Media Content</span>
+                                          <span class="text-secondary small text-truncate">Drafting next week's posts</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-purple-lt">DL</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Dinh Long</div>
+                                             <div class="text-secondary text-truncate small">Marketing</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="status-dot bg-secondary me-2"></span>
+                                          <span class="text-secondary">Pending</span>
+                                       </div>
+                                    </td>
+                                    <td><span class="badge bg-blue-lt">Low</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Ping</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Station #04 Diagnostics</span>
+                                          <span class="text-secondary small text-truncate">Checking voltage drop</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-red-lt">TA</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Luu Truong An</div>
+                                             <div class="text-secondary text-truncate small">Electrical Technician</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="status-dot status-dot-animated bg-green me-2"></span>
+                                          <span class="text-green">Online</span>
+                                       </div>
+                                    </td>
+                                    <td><span class="badge bg-red-lt">High</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Prepare Catering Order</span>
+                                          <span class="text-secondary small text-truncate">Table #10 (VIP)</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-orange-lt">HL</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Ha Linh</div>
+                                             <div class="text-secondary text-truncate small">Head Chef</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="status-dot bg-secondary me-2"></span>
+                                          <span class="text-secondary">Pending</span>
+                                       </div>
+                                    </td>
+                                    <td><span class="badge bg-yellow-lt">Med</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Ping</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Machine Calibration</span>
+                                          <span class="text-secondary small text-truncate">Espresso pressure check</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-green-lt">TD</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Nguyen Thuy Dung</div>
+                                             <div class="text-secondary text-truncate small">Barista</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="status-dot status-dot-animated bg-green me-2"></span>
+                                          <span class="text-green">Online</span>
+                                       </div>
+                                    </td>
+                                    <td><span class="badge bg-blue-lt">Low</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <a href="#" class="btn btn-ghost-secondary">View All</a>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                              </li>
+                              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                              <li class="page-item"><a class="page-link" href="#">2</a></li>
+                              <li class="page-item"><a class="page-link" href="#">3</a></li>
+                              <li class="page-item"><a class="page-link page-text" href="#">Next</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 21: Upcoming tasks --> 
+                  <div class="col-12 col-lg-6">
+                     <div class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Upcoming Tasks</h3>
+                           <div class="card-actions">
+                              <a href="#" class="btn btn-primary btn-sm">
+                                 <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-plus" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M12 5l0 14" />
+                                    <path d="M5 12l14 0" />
+                                 </svg>
+                                 Add Task
+                              </a>
+                           </div>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table table-vcenter card-table">
+                              <thead>
+                                 <tr>
+                                    <th style="width: 30%">Task Name</th>
+                                    <th style="width: 25%" class="d-none d-xl-table-cell">Assigned To</th>
+                                    <th style="width: 15%" class="d-none d-xxl-table-cell">Due Date</th>
+                                    <th style="width: 10%">Priority</th>
+                                    <th style="width: auto" class="text-end"></th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Firmware Upgrade v2.4</span>
+                                          <span class="text-secondary small text-truncate">Stations #01 - #05</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-red-lt">TA</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Luu Truong An</div>
+                                             <div class="text-secondary text-truncate small">Electrical Technician</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">Jan 15, 2026</td>
+                                    <td><span class="badge bg-red-lt">High</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">New Menu Tasting</span>
+                                          <span class="text-secondary small text-truncate">Spring Season Special</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-orange-lt">HL</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Ha Linh</div>
+                                             <div class="text-secondary text-truncate small">Head Chef</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">Jan 16, 2026</td>
+                                    <td><span class="badge bg-yellow-lt">Med</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Clean Water Filters</span>
+                                          <span class="text-secondary small text-truncate">All dispensing units</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-green-lt">TD</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Nguyen Thuy Dung</div>
+                                             <div class="text-secondary text-truncate small">Barista</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">Jan 17, 2026</td>
+                                    <td><span class="badge bg-blue-lt">Low</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Import Coffee Beans</span>
+                                          <span class="text-secondary small text-truncate">Supplier: Arabica VN</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-primary-lt">MN</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Minh Nghia</div>
+                                             <div class="text-secondary text-truncate small">Manager</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">Jan 18, 2026</td>
+                                    <td><span class="badge bg-red-lt">High</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">EV Club Guest List</span>
+                                          <span class="text-secondary small text-truncate">Confirm VIP attendees</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-pink-lt">TM</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Luong Thi Tra My</div>
+                                             <div class="text-secondary text-truncate small">Receptionist</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">Jan 20, 2026</td>
+                                    <td><span class="badge bg-yellow-lt">Med</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-truncate">Update Billboard Ads</span>
+                                          <span class="text-secondary small text-truncate">Replace holiday theme</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-purple-lt">DL</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Dinh Long</div>
+                                             <div class="text-secondary text-truncate small">Marketing</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">Jan 21, 2026</td>
+                                    <td><span class="badge bg-blue-lt">Low</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">View</a></td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <a href="#" class="btn btn-ghost-secondary">View All</a>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                              </li>
+                              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                              <li class="page-item"><a class="page-link" href="#">2</a></li>
+                              <li class="page-item"><a class="page-link" href="#">3</a></li>
+                              <li class="page-item"><a class="page-link page-text" href="#">Next</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 22: Completed tasks -->
+                  <div class="col-12">
+                     <div class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Completed Tasks</h3>
+                           <div class="card-actions">
+                              <a href="#" class="btn btn-success btn-sm" id="btn-export-pdf">
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-2">
+                                    <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2"></path>
+                                    <path d="M7 11l5 5l5 -5"></path>
+                                    <path d="M12 4l0 12"></path>
+                                 </svg>
+                                 Export Report
+                              </a>
+                           </div>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table table-vcenter card-table" id="table-completed-tasks">
+                              <thead>
+                                 <tr>
+                                    <th style="width: 30%">Task Name</th>
+                                    <th style="width: 25%" class="d-none d-xl-table-cell">Assigned To</th>
+                                    <th style="width: 15%" class="d-none d-xxl-table-cell">Completion Date</th>
+                                    <th style="width: 10%">Status</th>
+                                    <th style="width: auto" class="text-end"></th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-secondary">Update Guest Check-in Guidelines</span>
+                                          <span class="text-secondary small text-truncate">Approved by Manager</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-pink-lt">TM</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Luong Thi Tra My</div>
+                                             <div class="text-secondary text-truncate small">Receptionist</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">
+                                       Jan 08, 2026
+                                    </td>
+                                    <td><span class="badge bg-green-lt">Completed</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Details</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-secondary">Replace Damaged Connector - Station #02</span>
+                                          <span class="text-secondary small text-truncate">Ticket #4022 resolved</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-red-lt">TA</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Luu Truong An</div>
+                                             <div class="text-secondary text-truncate small">Electrical Technician</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">
+                                       Jan 05, 2026
+                                    </td>
+                                    <td><span class="badge bg-green-lt">Completed</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Details</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-secondary">Review 2025 Annual Report</span>
+                                          <span class="text-secondary small text-truncate">Sent to Board</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-azure-lt">MN</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Minh Nghia</div>
+                                             <div class="text-secondary text-truncate small">Manager</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">
+                                       Jan 02, 2026
+                                    </td>
+                                    <td><span class="badge bg-green-lt">Completed</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Details</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-secondary">Design "New Year" Promo Banner</span>
+                                          <span class="text-secondary small text-truncate">Posted on Facebook</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-purple-lt">DL</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Dinh Long</div>
+                                             <div class="text-secondary text-truncate small">Marketing Specialist</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">
+                                       Dec 30, 2025
+                                    </td>
+                                    <td><span class="badge bg-green-lt">Completed</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Details</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-secondary">Deep Clean Coffee Machine</span>
+                                          <span class="text-secondary small text-truncate">Monthly maintenance</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-cyan-lt">LA</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Vu Linh Anh</div>
+                                             <div class="text-secondary text-truncate small">Housekeeping</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">
+                                       Jan 07, 2026
+                                    </td>
+                                    <td><span class="badge bg-green-lt">Completed</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Details</a></td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="d-flex flex-column py-2">
+                                          <span class="font-weight-medium text-secondary">Submit Incident Report #09</span>
+                                          <span class="text-secondary small text-truncate">Minor scratch on customer car</span>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-gray-lt">NV</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Pham Nhat Vuong</div>
+                                             <div class="text-secondary text-truncate small">Security Guard</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td class="d-none d-xxl-table-cell text-secondary">
+                                       Jan 09, 2026
+                                    </td>
+                                    <td><span class="badge bg-green-lt">Completed</span></td>
+                                    <td class="text-end"><a href="#" class="btn btn-ghost-secondary btn-sm">Details</a></td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <a href="#" class="btn btn-ghost-secondary">View All</a>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">
+                                 Previous
+                                 </a>
+                              </li>
+                              <li class="page-item active">
+                                 <a class="page-link" href="#">1</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">2</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">3</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">4</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link" href="#">5</a>
+                              </li>
+                              <li class="page-item">
+                                 <a class="page-link page-text" href="#">
+                                 Next
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Section: Finances Management -->
+                  <div class="col-12">
+                     <div class="d-flex align-items-center w-100">
+                        <h2 class="page-title mb-0">FINANCES MANAGEMENT</h2>
+                        <a href="#" class="btn btn-sm btn-ghost-secondary ms-auto">
+                        View All
+                        </a>
+                     </div>
+                  </div>
+                  <!-- Card 23: Payroll -->
+                  <div class="col-12">
+                     <div class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Payroll</h3>
+                        </div>
+                        <div class="card-body border-bottom py-3">
+                           <div class="d-flex">
+                              <div class="text-secondary">
+                                 Show
+                                 <div class="mx-2 d-inline-block">
+                                    <input type="text" class="form-control form-control-sm" value="10" size="3" aria-label="Employees count" />
+                                 </div>
+                                 entries
+                              </div>
+                              <div class="ms-auto text-secondary">
+                                 Search:
+                                 <div class="ms-2 d-inline-block">
+                                    <input type="text" class="form-control form-control-sm" aria-label="Search employee" />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table table-selectable card-table table-vcenter text-nowrap datatable">
+                              <thead>
+                                 <tr>
+                                    <th class="w-1">
+                                       <input class="form-check-input m-0 align-middle" type="checkbox" aria-label="Select all employees" />
+                                    </th>
+                                    <th class="w-1">
+                                       No.
+                                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                          class="icon icon-sm icon-thick icon-2">
+                                          <path d="M6 15l6 -6l6 6"></path>
+                                       </svg>
+                                    </th>
+                                    <th>Employee Name</th>
+                                    <th>Client</th>
+                                    <th>Role</th>
+                                    <th>Pay Period</th>
+                                    <th>Status</th>
+                                    <th>Salary (VND)</th>
+                                    <th></th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000101</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-azure-lt">MN</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Tran Minh Nghia</a>
+                                       </div>
+                                    </td>
+                                    <td>276 Nguyen Xien, Thanh Xuan, Hanoi</td>
+                                    <td>Manager</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>18,000,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000102</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-red-lt">TA</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Luu Truong An</a>
+                                       </div>
+                                    </td>
+                                    <td>45 Lang Ha, Dong Da, Hanoi</td>
+                                    <td>Electrical Technician</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-warning me-1"></span> Pending</td>
+                                    <td>13,500,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000103</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-green-lt">TD</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Nguyen Thuy Dung</a>
+                                       </div>
+                                    </td>
+                                    <td>276 Nguyen Xien, Thanh Xuan, Hanoi</td>
+                                    <td>Barista</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>9,500,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000104</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-pink-lt">TM</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Luong Thi Tra My</a>
+                                       </div>
+                                    </td>
+                                    <td>45 Lang Ha, Dong Da, Hanoi</td>
+                                    <td>Receptionist</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 7 Days</td>
+                                    <td>10,200,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000105</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-cyan-lt">LA</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Vu Linh Anh</a>
+                                       </div>
+                                    </td>
+                                    <td>276 Nguyen Xien, Thanh Xuan, Hanoi</td>
+                                    <td>Cleaner</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-warning me-1"></span> Pending</td>
+                                    <td>7,800,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000106</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-gray-lt">NV</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Pham Nhat Vuong</a>
+                                       </div>
+                                    </td>
+                                    <td>45 Lang Ha, Dong Da, Hanoi</td>
+                                    <td>Security Guard</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>9,000,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000107</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-purple-lt">DL</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Tran Dinh Long</a>
+                                       </div>
+                                    </td>
+                                    <td>276 Nguyen Xien, Thanh Xuan, Hanoi</td>
+                                    <td>Marketing Specialist</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 3 Days</td>
+                                    <td>12,000,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000108</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-indigo-lt">HL</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Tran Ha Linh</a>
+                                       </div>
+                                    </td>
+                                    <td>45 Lang Ha, Dong Da, Hanoi</td>
+                                    <td>Chef</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-warning me-1"></span> Pending</td>
+                                    <td>14,500,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000109</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-green-lt">QB</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Ngo Quoc Bao</a>
+                                       </div>
+                                    </td>
+                                    <td>276 Nguyen Xien, Thanh Xuan, Hanoi</td>
+                                    <td>Barista</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>9,200,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">000110</span></td>
+                                    <td>
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-orange-lt">TT</span>
+                                          <a href="#" class="text-reset" tabindex="-1">Dang Thuy Trang</a>
+                                       </div>
+                                    </td>
+                                    <td>45 Lang Ha, Dong Da, Hanoi</td>
+                                    <td>Receptionist</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 5 Days</td>
+                                    <td>10,000,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View payslip</a>
+                                             <a class="dropdown-item" href="#">Edit</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <a href="#" class="btn btn-ghost-secondary">View All</a>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                              </li>
+                              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                              <li class="page-item"><a class="page-link" href="#">2</a></li>
+                              <li class="page-item"><a class="page-link" href="#">3</a></li>
+                              <li class="page-item"><a class="page-link page-text" href="#">Next</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 24: Operating expenses -->
+                  <div class="col-12">
+                     <div class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Operating Expenses</h3>
+                        </div>
+                        <div class="card-body border-bottom py-3">
+                           <div class="d-flex">
+                              <div class="text-secondary">
+                                 Show
+                                 <div class="mx-2 d-inline-block">
+                                    <input
+                                       type="text"
+                                       class="form-control form-control-sm"
+                                       value="10"
+                                       size="3"
+                                       aria-label="Expenses count"
+                                       />
+                                 </div>
+                                 entries
+                              </div>
+                              <div class="ms-auto text-secondary">
+                                 Search:
+                                 <div class="ms-2 d-inline-block">
+                                    <input
+                                       type="text"
+                                       class="form-control form-control-sm"
+                                       aria-label="Search expense"
+                                       />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table table-selectable card-table table-vcenter text-nowrap datatable">
+                              <thead>
+                                 <tr>
+                                    <th class="w-1">
+                                       <input class="form-check-input m-0 align-middle" type="checkbox" aria-label="Select all expenses" />
+                                    </th>
+                                    <th class="w-1">
+                                       No.
+                                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                          class="icon icon-sm icon-thick icon-2">
+                                          <path d="M6 15l6 -6l6 6"></path>
+                                       </svg>
+                                    </th>
+                                    <th>Expense</th>
+                                    <th>Vendor / Notes</th>
+                                    <th>Category</th>
+                                    <th>Billing Period</th>
+                                    <th>Status</th>
+                                    <th>Amount (VND)</th>
+                                    <th></th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000201</span></td>
+                                    <td>Office Rent</td>
+                                    <td>276 Nguyen Xien, Thanh Xuan, Hanoi</td>
+                                    <td>Rent</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>87,500,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View receipt</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000202</span></td>
+                                    <td>Electricity &amp; Water</td>
+                                    <td>EVN / Water Utility</td>
+                                    <td>Utilities</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-warning me-1"></span> Pending</td>
+                                    <td>17,000,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View bill</a>
+                                             <a class="dropdown-item" href="#">Mark as paid</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000203</span></td>
+                                    <td>Internet &amp; Software</td>
+                                    <td>FPT / SaaS subscriptions</td>
+                                    <td>IT &amp; Subscriptions</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 7 Days</td>
+                                    <td>6,125,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Schedule payment</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000204</span></td>
+                                    <td>Equipment Maintenance</td>
+                                    <td>Maintenance contract</td>
+                                    <td>Maintenance</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-warning me-1"></span> Pending</td>
+                                    <td>10,500,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View receipt</a>
+                                             <a class="dropdown-item" href="#">Mark as paid</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000205</span></td>
+                                    <td>Cleaning &amp; Supplies</td>
+                                    <td>Monthly consumables</td>
+                                    <td>Supplies</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 3 Days</td>
+                                    <td>4,125,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Schedule payment</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000206</span></td>
+                                    <td>Logistics &amp; Delivery</td>
+                                    <td>Logistics partner</td>
+                                    <td>Logistics</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>8,250,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View receipt</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000207</span></td>
+                                    <td>Security Service</td>
+                                    <td>Building security monthly fee</td>
+                                    <td>Security</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-warning me-1"></span> Pending</td>
+                                    <td>5,800,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Mark as paid</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000208</span></td>
+                                    <td>Office Snacks</td>
+                                    <td>Pantry restock (weekly)</td>
+                                    <td>Supplies</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 5 Days</td>
+                                    <td>2,350,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View receipt</a>
+                                             <a class="dropdown-item" href="#">Schedule payment</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000209</span></td>
+                                    <td>Marketing Tools</td>
+                                    <td>Email / CRM subscription renewal</td>
+                                    <td>IT &amp; Subscriptions</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td>3,990,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View receipt</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" /></td>
+                                    <td><span class="text-secondary">OP-000210</span></td>
+                                    <td>Business Travel</td>
+                                    <td>Client meeting transportation</td>
+                                    <td>Travel</td>
+                                    <td>Jan 2026</td>
+                                    <td><span class="badge bg-secondary me-1"></span> Due in 10 Days</td>
+                                    <td>1,650,000</td>
+                                    <td class="text-end">
+                                       <div class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Actions
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Schedule payment</a>
+                                             <a class="dropdown-item" href="#">Edit expense</a>
+                                             <a class="dropdown-item" href="#">Duplicate</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <a href="#" class="btn btn-ghost-secondary">View All</a>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                              </li>
+                              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                              <li class="page-item"><a class="page-link" href="#">2</a></li>
+                              <li class="page-item"><a class="page-link" href="#">3</a></li>
+                              <li class="page-item"><a class="page-link page-text" href="#">Next</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Card 25: Customer invoice table -->
+                  <div class="col-12">
+                     <div class="card">
+                        <div class="card-header">
+                           <h3 class="card-title">Customer Invoice</h3>
+                        </div>
+                        <div class="card-body border-bottom py-3">
+                           <div class="d-flex">
+                              <div class="text-secondary">
+                                 Show
+                                 <div class="mx-2 d-inline-block">
+                                    <input type="text" class="form-control form-control-sm" value="10" size="3" aria-label="Invoices count" />
+                                 </div>
+                                 entries
+                              </div>
+                              <div class="ms-auto text-secondary">
+                                 Search:
+                                 <div class="ms-2 d-inline-block">
+                                    <input type="text" class="form-control form-control-sm" aria-label="Search invoice" />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table table-selectable card-table table-vcenter text-nowrap datatable">
+                              <thead>
+                                 <tr>
+                                    <th class="w-1">
+                                       <input class="form-check-input m-0 align-middle" type="checkbox" aria-label="Select all invoices" />
+                                    </th>
+                                    <th class="w-1">
+                                       NO
+                                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                          aria-hidden="true" focusable="false" class="icon icon-sm icon-thick icon-2">
+                                          <path d="M6 15l6 -6l6 6"></path>
+                                       </svg>
+                                    </th>
+                                    <th>Customer</th>
+                                    <th>Item</th>
+                                    <th>Quantity</th>
+                                    <th>Unit price (VND)</th>
+                                    <th>Amount (VND)</th>
+                                    <th>Payment method</th>
+                                    <th>Transaction time</th>
+                                    <th>Status</th>
+                                    <th></th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000209</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-indigo-lt">TT</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Hoang Thanh Tam</div>
+                                             <div class="text-secondary text-truncate small">tam.hoang@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Business Ticket</td>
+                                    <td>1</td>
+                                    <td>139,000</td>
+                                    <td>139,000</td>
+                                    <td>E-wallet</td>
+                                    <td>11 Jan 2026, 10:44</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000209</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-indigo-lt">TT</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Hoang Thanh Tam</div>
+                                             <div class="text-secondary text-truncate small">tam.hoang@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Business Ticket</td>
+                                    <td>1</td>
+                                    <td>139,000</td>
+                                    <td>139,000</td>
+                                    <td>E-wallet</td>
+                                    <td>11 Jan 2026, 10:42</td>
+                                    <td><span class="badge bg-danger me-1"></span> Transaction failed</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Retry payment</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000208</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-orange-lt">LM</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Pham Le Minh</div>
+                                             <div class="text-secondary text-truncate small">minh.pham@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>First Class Ticket</td>
+                                    <td>1</td>
+                                    <td>199,000</td>
+                                    <td>199,000</td>
+                                    <td>Cash</td>
+                                    <td>11 Jan 2026, 10:11</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000207</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-azure-lt">TT</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Nguyen Thu Trang</div>
+                                             <div class="text-secondary text-truncate small">trang.nguyen@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Economy Ticket</td>
+                                    <td>1</td>
+                                    <td>89,000</td>
+                                    <td>89,000</td>
+                                    <td>Bank transfer</td>
+                                    <td>11 Jan 2026, 09:41</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000207</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-azure-lt">TT</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Nguyen Thu Trang</div>
+                                             <div class="text-secondary text-truncate small">trang.nguyen@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Economy Ticket</td>
+                                    <td>1</td>
+                                    <td>89,000</td>
+                                    <td>89,000</td>
+                                    <td>Bank transfer</td>
+                                    <td>11 Jan 2026, 09:36</td>
+                                    <td><span class="badge bg-danger me-1"></span> Transaction failed</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Retry payment</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000206</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-green-lt">QH</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Le Quang Huy</div>
+                                             <div class="text-secondary text-truncate small">huy.le@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Lounge single ticket (Adult)</td>
+                                    <td>2</td>
+                                    <td>59,000</td>
+                                    <td>118,000</td>
+                                    <td>E-wallet</td>
+                                    <td>11 Jan 2026, 08:58</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000205</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-indigo-lt">KL</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Vu Khanh Linh</div>
+                                             <div class="text-secondary text-truncate small">linh.vu@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Business Ticket</td>
+                                    <td>1</td>
+                                    <td>139,000</td>
+                                    <td>139,000</td>
+                                    <td>Bank transfer</td>
+                                    <td>10 Jan 2026, 21:12</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000204</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-orange-lt">GB</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Pham Gia Bao</div>
+                                             <div class="text-secondary text-truncate small">bao.pham@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>First Class Ticket</td>
+                                    <td>1</td>
+                                    <td>199,000</td>
+                                    <td>199,000</td>
+                                    <td>Cash</td>
+                                    <td>10 Jan 2026, 18:47</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000203</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-green-lt">QH</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Le Quang Huy</div>
+                                             <div class="text-secondary text-truncate small">huy.le@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Economy Ticket</td>
+                                    <td>1</td>
+                                    <td>89,000</td>
+                                    <td>89,000</td>
+                                    <td>E-wallet</td>
+                                    <td>10 Jan 2026, 09:15</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td><input class="form-check-input m-0 align-middle table-selectable-check" type="checkbox" aria-label="Select invoice"></td>
+                                    <td><span class="text-secondary">000202</span></td>
+                                    <td class="d-none d-xl-table-cell">
+                                       <div class="d-flex align-items-center">
+                                          <span class="avatar avatar-xs me-2 rounded bg-azure-lt">TH</span>
+                                          <div class="flex-fill text-truncate">
+                                             <div class="font-weight-medium text-truncate">Tran Thu Ha</div>
+                                             <div class="text-secondary text-truncate small">ha.tran@example.com</div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>Car wash</td>
+                                    <td>1</td>
+                                    <td>69,000</td>
+                                    <td>69,000</td>
+                                    <td>Bank transfer</td>
+                                    <td>09 Jan 2026, 16:30</td>
+                                    <td><span class="badge bg-success me-1"></span> Paid</td>
+                                    <td class="text-end">
+                                       <span class="dropdown">
+                                          <button class="btn dropdown-toggle align-text-top" data-bs-boundary="viewport" data-bs-toggle="dropdown">Actions</button>
+                                          <div class="dropdown-menu dropdown-menu-end">
+                                             <a class="dropdown-item" href="#">View invoice</a>
+                                             <a class="dropdown-item" href="#">Refund</a>
+                                          </div>
+                                       </span>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <div class="card-footer d-flex align-items-center">
+                           <a href="#" class="btn btn-ghost-secondary">View All</a>
+                           <ul class="pagination m-0 ms-auto">
+                              <li class="page-item disabled">
+                                 <a class="page-link page-text" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                              </li>
+                              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                              <li class="page-item"><a class="page-link" href="#">2</a></li>
+                              <li class="page-item"><a class="page-link" href="#">3</a></li>
+                              <li class="page-item">
+                                 <a class="page-link page-text" href="#">Next</a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- Footer -->
+      <footer class="footer footer-transparent d-print-none">
+         <div class="container-xl">
+            <div class="row align-items-center justify-content-between">
+               <div class="col-12 col-md-auto text-center text-md-start mb-2 mb-md-0">
+                  <span class="text-secondary">
+                  Copyright © 2026
+                  <a href="." class="link-secondary fw-semibold">Hellospark</a>
+                  · All rights reserved
+                  </span>
+               </div>
+               <div class="col-12 col-md-auto text-center text-md-end">
+                  <ul class="list-inline list-inline-dots mb-0 text-secondary">
+                     <li class="list-inline-item">
+                        Version <strong>v1.0.0</strong>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+      <script src="../static/js/index.js"></script>
+   </body>
+</html>

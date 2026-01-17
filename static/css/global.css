@@ -1,0 +1,90 @@
+:root {
+  --tblr-primary: #1552AB;
+  
+  /* Chart: Ports Status */
+  --chart-ports-active-bg: color-mix(in srgb, transparent, var(--tblr-primary) 100%);
+  --chart-ports-track-bg: color-mix(in srgb, transparent, var(--tblr-primary) 10%);
+  
+  /* Chart: Revenue */
+  --chart-revenue-bg-color-0: var(--tblr-primary);
+  --chart-revenue-bg-fill-0: color-mix(in srgb, transparent, var(--tblr-primary) 10%);
+}
+
+/* Chart profit achievement */
+.progress {
+  background-color: color-mix(in srgb, transparent, var(--tblr-primary) 10%);
+}
+
+.progress-bar.bg-primary {
+  background-color: var(--tblr-primary);
+}
+
+/* Shadow */
+.card {
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08), 0 0 4px rgba(0, 0, 0, 0.04);
+  border: none;
+}
+
+/* ApexCharts Customization */
+.apexcharts-tooltip {
+  background: #0f172a !important;
+  border: none !important;
+  color: #fff;
+}
+
+.apexcharts-tooltip,
+.apexcharts-tooltip * {
+  font-family: inherit !important;
+  font-size: 12px !important;
+}
+
+.apexcharts-tooltip-title {
+  background: transparent !important;
+  font-weight: 600;
+  margin: 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+.tooltip-card {
+  position: relative;
+  overflow: visible;
+}
+
+.tooltip-float {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  background: #0f172a;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+  box-shadow: 0 10px 30px rgba(0,0,0,.45);
+
+  opacity: 0;
+  pointer-events: none;
+  transition: all .15s ease;
+  z-index: 1000;
+}
+
+.tooltip-card:hover .tooltip-float {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.tooltip-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.tooltip-value {
+  color: #cbd5f5;
+}
+
+.table td .dropdown-menu {
+                     right: 0;
+                     left: auto;
+                     }
